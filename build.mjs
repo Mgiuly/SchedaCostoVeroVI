@@ -18,6 +18,8 @@ for (const f of file) {
   };
   let html = r('src/scheda.html');
   for (const [k, v] of Object.entries(parti)) html = html.split(k).join(v);
+  // le schede di prova (dati sintetici) non vanno indicizzate, come nella versione approvata da Marco
+  if (codice.startsWith('PROVA-')) html = html.replace('<meta name="theme-color"', '<meta name="robots" content="noindex,nofollow">\n<meta name="theme-color"');
   const out = 'schede/' + codice + '.html';
   writeFileSync(out, html);
   const ext = [...html.matchAll(/(?:src|href)=["'](https?:[^"']+)/g)].map(m => m[1]);

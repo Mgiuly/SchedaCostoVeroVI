@@ -1,6 +1,6 @@
 # Scheda «costo vero» — Progetto 3
 
-Template che produce, per un singolo annuncio di Giuliato&Battistin, un file HTML unico e autonomo con il costo vero dell'acquisto o dell'affitto, la lettura da investitore, il badge OHA-fit e il posizionamento rispetto a OMI e Borsino. Nessun server, nessun database. Non pubblicato: la pubblicazione richiede l'approvazione di Marco.
+Template che produce, per un singolo annuncio di Giuliato&Battistin, un file HTML unico e autonomo con il costo vero dell'acquisto o dell'affitto, la lettura da investitore, il badge OHA-fit e il posizionamento rispetto a OMI e Borsino. Nessun server, nessun database. Pubblicato su GitHub (`Mgiuly/SchedaCostoVeroVI`) con approvazione di Marco del 27/12/2026; le pagine si servono con `https://rawcdn.githack.com/Mgiuly/SchedaCostoVeroVI/<hash completo del commit>/schede/<codice>.html`. Le schede `PROVA-…` contengono dati sintetici e portano `noindex`. L'inserimento di una scheda nel sito dell'agenzia resta un passo separato, da approvare.
 
 ## Generare una nuova scheda da un annuncio
 
