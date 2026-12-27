@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<script id="parametri">
+/* =====================================================================
+   PARAMETRI DELL'IMMOBILE — unico punto da compilare.
+   Codice gestionale: PROVA-VI-VENDITA
+   Generata da template il 2026-12-27 con dati importati: P1 f17d2f1, P2 647d931 (importati il 2026-12-27)
+   OMI, Borsino, notaio, mutuo e canoni sono ipotesi di QUESTA scheda:
+   fonte e periodo obbligatori, altrimenti la scheda viene rifiutata.
+   ===================================================================== */
+var PARAMETRI = {
+  "contratto": "vendita",
+  "codiceGestionale": "PROVA-VI-VENDITA",
+  "urlAnnuncio": "https://www.giuliatobattistin.it/",
+  "comune": "Vicenza",
+  "zona": "Zona 2 dell'Accordo territoriale (dato sintetico)",
+  "superficieCommerciale": 95,
+  "tipologia": "Appartamento trilocale",
+  "stato": "Buono, abitabile",
+  "categoriaCatastale": "A/2",
+  "renditaCatastale": 800,
+  "ape": {
+    "esistente": true,
+    "classe": "D"
+  },
+  "speseCondominialiMensili": 120,
+  "prezzo": 185000,
+  "venditore": "privato",
+  "primaCasa": true,
+  "notaio": {
+    "min": 2000,
+    "max": 3000,
+    "fonte": "Ipotesi sintetica di prova",
+    "periodo": "dicembre 2026"
+  },
+  "mutuo": {
+    "quotaFinanziataPct": 80,
+    "tassoAnnuoPct": 3,
+    "anni": 25,
+    "fonte": "Ipotesi sintetica di prova",
+    "periodo": "dicembre 2026"
+  },
+  "omi": {
+    "min": 1300,
+    "max": 1900,
+    "fonte": "Valori sintetici di prova (non OMI reali)",
+    "periodo": "2° semestre 2025 (sintetico)"
+  },
+  "borsino": {
+    "min": 1500,
+    "max": 2100,
+    "fonte": "Valori sintetici di prova (non Borsino reale)",
+    "periodo": "2026 (sintetico)"
+  },
+  "investitore": {
+    "canoneLibero": {
+      "mensile": 750,
+      "fonte": "Ipotesi sintetica di prova",
+      "periodo": "dicembre 2026"
+    },
+    "concordato": {
+      "area": "citta",
+      "zona": 2,
+      "superficie": {
+        "calpestabile": 85,
+        "garage": 15
+      },
+      "punteggio": {
+        "tipologia": "fino14",
+        "eta": "oltre35",
+        "accessori": 4
+      }
+    },
+    "imu": {
+      "aliquotaLiberoPct": 1.06,
+      "aliquotaConcordatoPct": 0.66,
+      "fonte": "Prospetto aliquote IMU 2026 Comune di Vicenza (dal Progetto 2)",
+      "periodo": "2026"
+    },
+    "mesiSfitto": 1,
+    "costiAnnui": {
+      "manutenzione": 300,
+      "assicurazione": 150
+    }
+  }
+};
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>try{if(window.self!==window.top)document.documentElement.classList.add("embedded")}catch(e){document.documentElement.classList.add("embedded")}</script>
+<title>Costo vero — Appartamento trilocale Vicenza | Giuliato&amp;Battistin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#2C3E50;--deep:#0D1F31;--line:rgba(255,255,255,.16);--line-strong:rgba(255,255,255,.34);
+  --text:rgba(255,255,255,.88);--muted:rgba(255,255,255,.72);--white:#fff;
+  --teal:#0F766E;--teal-hover:#115E59;--mint:#32D296;--red:#E74C3C;--red-text:#FF9B8F;--amber:#B45309;
+  --sheet:#fff;--sheet-text:#2C3E50;--sheet-muted:#56677A;--sheet-line:#DCE1E6;--sheet-soft:#F4F6F8;
+  --font-display:'Montserrat','Helvetica Neue',Arial,sans-serif;--font-body:'Open Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --space-1:8px;--space-2:16px;--space-3:24px;--space-4:32px;--space-5:48px;
+  --radius-panel:16px;--radius-field:10px;--radius-pill:9999px;
+  --shadow-panel:0 18px 40px -18px rgba(0,0,0,.55);--shadow-focus:0 0 0 3px rgba(50,210,150,.35);
+  --ease-out:cubic-bezier(.22,1,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;color-scheme:dark}
+body{font-family:var(--font-body);font-size:15px;line-height:1.6;margin:0;padding:var(--space-5) var(--space-2) 96px;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+::selection{background:var(--mint);color:var(--deep)}
+:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+[hidden]{display:none!important}
+.container{max-width:960px;margin:0 auto}
+html.embedded body{padding-top:var(--space-2);padding-bottom:var(--space-4)}
+html.embedded .page-head .brand,html.embedded .page-head h1{display:none}
+html.embedded .page-head{margin-bottom:var(--space-3)}
+.page-head{text-align:center;margin-bottom:var(--space-4)}
+.page-head .brand{font-family:var(--font-display);font-size:14px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--muted);margin:0 0 var(--space-2)}
+.page-head h1{font-family:var(--font-display);font-size:clamp(26px,5vw,36px);font-weight:700;letter-spacing:-.01em;line-height:1.15;color:var(--white);margin:0;text-wrap:balance}
+.page-head .subtitle{margin:var(--space-2) auto 0;max-width:62ch;color:var(--muted)}
+.note{margin:0 0 var(--space-4);padding:var(--space-2) var(--space-3);background:rgba(250,145,90,.1);border:1px solid rgba(250,145,90,.4);border-radius:var(--radius-field);font-size:13.5px;line-height:1.6}
+.note strong{color:var(--white)}
+@media (max-width:640px){form{padding:var(--space-3)}}
+.btn{font-family:var(--font-display);color:#fff;display:inline-flex;justify-content:center;align-items:center;padding:16px 32px;min-height:48px;border:1px solid transparent;border-radius:var(--radius-pill);font-size:15px;font-weight:600;letter-spacing:.04em;cursor:pointer;transition:background-color .2s var(--ease-out),transform .2s var(--ease-out)}
+.btn:hover{transform:translateY(-1px)}.btn:active{transform:none}
+.btn-primary{background:var(--teal)}.btn-primary:hover{background:var(--teal-hover)}
+.results{margin-top:var(--space-5);background:var(--sheet);color:var(--sheet-muted);padding:var(--space-5);border-radius:var(--radius-panel);box-shadow:var(--shadow-panel);scroll-margin-top:var(--space-3)}
+@media (max-width:640px){.results{padding:var(--space-3)}}
+.results:focus{outline:none}
+.results.reveal{animation:reveal .5s var(--ease-out)}
+@keyframes reveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.results.reveal{animation:none}.btn{transition:none}.btn:hover{transform:none}}
+.results h2{font-family:var(--font-display);font-size:20px;font-weight:700;color:var(--sheet-text);margin:0 0 var(--space-2);padding-top:var(--space-4);border-top:1px solid var(--sheet-line)}
+.results h2:first-child{padding-top:0;border-top:0}
+.kicker{margin:0;font-family:var(--font-display);font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--teal)}
+.big{display:block;margin:6px 0 var(--space-1);font-family:var(--font-display);font-size:clamp(26px,5vw,40px);font-weight:700;letter-spacing:-.02em;line-height:1.15;color:var(--sheet-text);font-variant-numeric:tabular-nums}
+.sheet-note{margin:0 0 var(--space-2);font-size:14px;overflow-wrap:anywhere}
+.results,.container{min-width:0;max-width:100%}
+.pill{display:inline-block;padding:2px 10px;border-radius:var(--radius-pill);font-size:12.5px;font-weight:700}
+.pill.ok{background:#DCFCE7;color:#14532D}.pill.ko{background:#FEE2E2;color:#7F1D1D}.pill.mid{background:#FEF3C7;color:#78350F}
+.tbl-wrap{overflow-x:auto;margin:0 0 var(--space-2)}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:10px 8px;border-bottom:1px solid var(--sheet-line);text-align:right;vertical-align:top}
+th:first-child,td:first-child{text-align:left}
+thead th{font-family:var(--font-display);font-size:12.5px;letter-spacing:.04em;color:var(--sheet-text);background:var(--sheet-soft)}
+tr.strong td{font-weight:700;color:var(--sheet-text)}
+td small{display:block;color:var(--sheet-muted);font-weight:400}
+.list{margin:0;padding-left:20px;font-size:13.5px;overflow-wrap:anywhere}.list li+li{margin-top:6px}
+.results :focus-visible{outline-color:var(--teal)}
+/* --- Specifico della scheda «costo vero» --- */
+.panel{background:var(--deep);border:1px solid var(--line);border-radius:var(--radius-panel);box-shadow:var(--shadow-panel);padding:var(--space-5)}
+@media (max-width:640px){.panel{padding:var(--space-3)}}
+.panel h2{font-family:var(--font-display);font-size:17px;font-weight:700;color:var(--white);margin:0 0 var(--space-3);padding-bottom:var(--space-2);border-bottom:1px solid var(--line)}
+.dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:var(--space-2) var(--space-5);margin:0}
+.dl div{min-width:0}.dl dt{font-size:12.5px;color:var(--muted);font-weight:600}.dl dd{margin:2px 0 0;color:var(--white);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.dl dd small{display:block;color:var(--muted);font-size:12.5px}
+.panel a{color:var(--mint)}
+.actions{display:flex;justify-content:center;margin-top:var(--space-4)}
+.errori{background:var(--deep);border:1px solid var(--red);border-radius:var(--radius-panel);padding:var(--space-4);color:var(--white)}
+.errori h2{font-family:var(--font-display);font-size:18px;margin:0 0 var(--space-2);color:var(--red-text)}
+.errori code{font-size:13px}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:var(--space-3);margin:0 0 var(--space-3)}
+.split>div{background:var(--sheet-soft);border-radius:var(--radius-field);padding:var(--space-3)}
+.split .big{font-size:clamp(24px,4vw,32px)}
+.badge{display:inline-flex;align-items:center;gap:var(--space-1);padding:6px 16px;border-radius:var(--radius-pill);background:var(--teal);color:#fff;font-family:var(--font-display);font-weight:700;font-size:14px;letter-spacing:.04em}
+.badge.no{background:var(--sheet-soft);color:var(--sheet-text)}
+.lang{font-size:13.5px;margin:var(--space-1) 0 0}.lang b{color:var(--sheet-text)}
+.pos3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:var(--space-2);margin:0 0 var(--space-2)}
+.pos3>div{border:1px solid var(--sheet-line);border-radius:var(--radius-field);padding:var(--space-2)}
+.pos3 .v{display:block;font-family:var(--font-display);font-weight:700;font-size:20px;color:var(--sheet-text);font-variant-numeric:tabular-nums}
+.pos3 small{display:block;font-size:12.5px}
+.print-only{display:none}
+@media print{
+  @page{margin:14mm}
+  body{background:#fff;color:#1B2733;padding:0;font-size:11pt}
+  .page-head .brand,.page-head h1{display:block!important}
+  .page-head h1{color:#1B2733}.page-head .brand,.page-head .subtitle{color:#56677A}
+  .panel{background:#fff;border:1px solid #DCE1E6;box-shadow:none;padding:16px}
+  .panel h2,.dl dd{color:#1B2733}.dl dt,.dl dd small{color:#56677A}.panel a{color:#0F766E}
+  .note{background:#fff;border-color:#DCE1E6;color:#1B2733}.note strong{color:#1B2733}
+  .results{box-shadow:none;padding:16px 0 0;margin-top:16px;animation:none}
+  .actions,.no-print{display:none!important}
+  .print-only{display:block}
+  .results h2,.split,.pos3,table{break-inside:avoid}
+  .badge{border:1px solid #0F766E;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+.results>h2:first-of-type{padding-top:0;border-top:0}
+.pos3 .v{white-space:nowrap;font-size:18px}
+@media print{.results h2{break-after:avoid}.results>h2:first-of-type{break-before:page}}
+
+</style>
+</head>
+<body>
+<div class="container">
+<header class="page-head">
+  <p class="brand">Giuliato&amp;Battistin · Scheda costo vero</p>
+  <h1 id="h1">Quanto costa davvero</h1>
+  <p class="subtitle" id="sub"></p>
+</header>
+<main id="app"></main>
+</div>
+<script id="vendor-p1">/* Importato da 01-oha-fit-checker/oha-fit-checker.html (blocchi oha-config, oha-data, oha-logic). Non modificare: rieseguire importa.mjs. */
+
+/* =====================================================================
+   CONFIGURAZIONE — modificabile senza toccare la logica
+   ===================================================================== */
+const CONFIG = {
+  contactUrl: {
+    en: "https://giuliatobattistin.it/en/contacts",
+    it: "https://giuliatobattistin.it/it/contatti"
+  },
+  defaultLang: "en",
+  // Soglia "al limite": canone fino al 5% sopra il tetto (SPEC-CLI.md, funzione 2)
+  nearLimitRatio: 0.05,
+  // Provvigione d'agenzia: un mese di canone + IVA 22% (USAG Italy, Private Rental, 07/06/2025)
+  commissionMonths: 1,
+  vatRate: 0.22
+};
+
+/* =====================================================================
+   DATI OHA — Vicenza incl. Longare (IT073)
+   Fonte: DTMO OHA Rate Lookup, travel.dod.mil
+   Parametri: Country Italy, Locality IT073, Year 2026, Month December,
+              Pay Period 16th. ROE 0,9079, climate code 2.
+   Data di efficacia: 16/12/2026
+   Data di verifica: 26/12/2026 (E, O, W-1, W-5); 27/12/2026 (W-2, W-3,
+              W-4; utility confermata mensile; MIHA confermato)
+   Riferimento nel repository: dati-oha-verificati.md
+   Importi in euro interi (valuta locale). Nessun valore interpolato.
+   Aggiornamento: sostituire i soli numeri di questo blocco e le date
+   (procedura nel README).
+   ===================================================================== */
+const OHA_DATA = {
+  locality: "IT073",
+  effectiveDate: "2026-12-16",
+  verifiedDate: "2026-12-27",
+  roe: 0.9079,
+  // Utility/recurring maintenance allowance MENSILE (tabella MONTHLY ALLOWANCES)
+  utility: { with: 1404, without: 1053 },
+  // MIHA una tantum, uguale per tutte le combinazioni verificate
+  miha: 688,
+  // Tetti di affitto mensili per fascia. verified: valore letto sullo strumento DTMO.
+  bands: [
+    { id: "E1-E4",  grades: ["E-1","E-2","E-3","E-4"],                 rent: { with: 1450, without: 1305 }, verified: true },
+    { id: "E5-E8",  grades: ["E-5","E-6","E-7","E-8"],                 rent: { with: 1600, without: 1440 }, verified: true },
+    { id: "E9",     grades: ["E-9"],                                   rent: { with: 2000, without: 1800 }, verified: true },
+    { id: "W1",     grades: ["W-1"],                                   rent: { with: 1600, without: 1440 }, verified: true },
+    { id: "W2",     grades: ["W-2"],                                   rent: { with: 1600, without: 1440 }, verified: true },
+    { id: "W3",     grades: ["W-3"],                                   rent: { with: 2000, without: 1800 }, verified: true },
+    { id: "W4",     grades: ["W-4"],                                   rent: { with: 2000, without: 1800 }, verified: true },
+    { id: "W5",     grades: ["W-5"],                                   rent: { with: 2200, without: 1980 }, verified: true },
+    { id: "O1-O3",  grades: ["O-1","O-2","O-3"],                       rent: { with: 1600, without: 1440 }, verified: true },
+    { id: "O4",     grades: ["O-4"],                                   rent: { with: 2000, without: 1800 }, verified: true },
+    { id: "O5+",    grades: ["O-5","O-6","O-7","O-8","O-9","O-10"],    rent: { with: 2200, without: 1980 }, verified: true }
+  ]
+};
+
+/* =====================================================================
+   LOGICA DI CALCOLO — funzioni pure, nessun accesso al DOM.
+   Tutti gli importi sono calcolati in centesimi interi per evitare
+   errori di arrotondamento, e restituiti in euro.
+   ===================================================================== */
+const OHA = (() => {
+  const c = (eur) => Math.round(Number(eur) * 100);   // euro -> centesimi
+  const e = (cents) => cents / 100;                   // centesimi -> euro
+  const statusKey = (hasDependents) => (hasDependents ? "with" : "without");
+
+  function bandForGrade(grade) {
+    return OHA_DATA.bands.find((b) => b.grades.includes(grade)) || null;
+  }
+
+  function capFor(grade, hasDependents) {
+    const b = bandForGrade(grade);
+    if (!b || !b.verified) return null;
+    return b.rent[statusKey(hasDependents)];
+  }
+
+  // Verdetto: inside (canone <= tetto), near (fino al 5% sopra), over.
+  function verdict(cap, rent) {
+    const capC = c(cap), rentC = c(rent);
+    const diffC = rentC - capC;
+    let state;
+    if (diffC <= 0) state = "inside";
+    else if (rentC * 100 <= capC * (100 + CONFIG.nearLimitRatio * 100)) state = "near";
+    else state = "over";
+    const overC = Math.max(0, diffC);
+    return {
+      state,
+      cap,
+      rent,
+      marginMonthly: e(Math.max(0, -diffC)),       // spazio residuo sotto il tetto
+      outOfPocketMonthly: e(overC),                 // quota fuori tetto a carico
+      outOfPocketAnnual: e(overC * 12),
+      overPercent: capC ? Math.round((diffC / capC) * 1000) / 10 : null
+    };
+  }
+
+  // Budget mensile: utility stimate confrontate con l'allowance, scostamento visibile.
+  function monthlyBudget({ rent, condo = 0, utilitiesEstimate = null, hasDependents }) {
+    const allowance = OHA_DATA.utility[statusKey(hasDependents)];
+    const utilC = utilitiesEstimate == null || utilitiesEstimate === "" ? null : c(utilitiesEstimate);
+    const totalC = c(rent) + c(condo) + (utilC || 0);
+    return {
+      rent, condo,
+      utilitiesEstimate: utilC == null ? null : e(utilC),
+      utilityAllowance: allowance,
+      // positivo = stima oltre l'allowance; negativo = sotto
+      utilityDelta: utilC == null ? null : e(utilC - c(allowance)),
+      totalMonthly: e(totalC),
+      utilitiesIncluded: utilC != null
+    };
+  }
+
+  // Costi d'ingresso: da anticipare e potenzialmente rimborsabile restano separati.
+  function entryCosts({ rent, depositMonths = 1, viaAgency = true }) {
+    const depositC = Math.round(c(rent) * Number(depositMonths));
+    const commissionC = viaAgency
+      ? Math.round(c(rent) * CONFIG.commissionMonths * (1 + CONFIG.vatRate))
+      : 0;
+    return {
+      deposit: e(depositC),
+      commission: e(commissionC),
+      commissionNet: viaAgency ? e(c(rent) * CONFIG.commissionMonths) : 0,
+      commissionVat: viaAgency ? e(commissionC - c(rent) * CONFIG.commissionMonths) : 0,
+      upfrontTotal: e(depositC + commissionC),       // da anticipare
+      potentiallyReimbursable: e(commissionC),        // provvigione: rimborso per i militari (USAG)
+      miha: OHA_DATA.miha                             // a confronto, non sommato
+    };
+  }
+
+  // Lato proprietario: fasce raggiungibili per un canone dato.
+  function ownerFit(rent) {
+    const out = { inside: [], near: [] };
+    for (const hasDep of [true, false]) {
+      for (const b of OHA_DATA.bands) {
+        if (!b.verified) continue;
+        const v = verdict(b.rent[statusKey(hasDep)], rent);
+        if (v.state === "over") continue;
+        out[v.state].push({ band: b.id, hasDependents: hasDep, cap: v.cap, outOfPocketMonthly: v.outOfPocketMonthly });
+      }
+    }
+    return out;
+  }
+
+  function check({ grade, hasDependents, rent, condo, utilitiesEstimate, depositMonths, viaAgency }) {
+    const cap = capFor(grade, hasDependents);
+    if (cap == null) return { error: "grade-unavailable" };
+    return {
+      grade, hasDependents,
+      verdict: verdict(cap, rent),
+      budget: monthlyBudget({ rent, condo, utilitiesEstimate, hasDependents }),
+      entry: entryCosts({ rent, depositMonths, viaAgency })
+    };
+  }
+
+  return { bandForGrade, capFor, verdict, monthlyBudget, entryCosts, ownerFit, check };
+})();
+</script>
+<script id="vendor-p2">/* Importato da 02-vendere-o-affittare/src/dati.js. Non modificare. */
+/* Blocco dati — Progetto 2 «Vendere o affittare a Vicenza».
+   Ogni valore porta fonte e data di verifica. Nessun valore è stato estratto dalle scansioni in fonti/:
+   le tabelle provengono dai file dati trascritti e riscontrati (vedi verifica/divergenze.md). */
+var DATI = {
+  verificatoIl: '27/12/2026',
+
+  citta: {
+    fonte: 'Accordo territoriale Comune di Vicenza 08/01/2019 (dep. 28/01/2019), All. 2 «Fasce di oscillazione», p. 54 di fonti/Accordo_Territoriale_Vicenza_completo_allegati_2019.pdf; trascrizione dati-fasce-citta-da-allegati.md, riscontrata 90/90 con la tabella del sito del Comune.',
+    classi: ['fino 50 mq', '51–70 mq', '71–100 mq', '101–120 mq', 'oltre 120 mq'],
+    limitiClassi: [50, 70, 100, 120],          // classe scelta sulla superficie convenzionale (regola osservata sul calcolatore del Comune)
+    // colonne 0–3: canone mensile complessivo in euro; colonna 4: euro/mq al mese
+    fasce: {
+      1: { inferiore: [[116,255],[255,308],[308,389],[389,442],[3.50,4.50]],
+           medio:     [[255,354],[308,416],[389,583],[442,608],[4.50,6.00]],
+           superiore: [[354,434],[416,487],[583,730],[608,762],[6.00,8.00]] },
+      2: { inferiore: [[116,244],[244,292],[292,366],[366,414],[3.00,3.50]],
+           medio:     [[244,324],[292,359],[366,503],[414,555],[3.50,5.50]],
+           superiore: [[324,393],[359,439],[503,624],[555,694],[5.50,7.00]] },
+      3: { inferiore: [[116,229],[229,272],[272,338],[338,381],[2.50,3.50]],
+           medio:     [[229,307],[272,324],[338,446],[381,497],[3.50,5.00]],
+           superiore: [[307,370],[324,399],[446,555],[497,624],[5.00,6.50]] }
+    },
+    coeffOsservatoComune: 1.14256,
+    coeffOsservatoFonte: 'Calcolatore online del Comune di Vicenza (servizi2.comune.vicenza.it/servizi/elenco/canone.php), interrogato il 27/12/2026: coefficiente costante sulle fasce base 2019. Origine (indice, periodo, quota 75%) non documentata dal Comune.'
+  },
+
+  provincia: {
+    fonte: 'Accordo territoriale Comuni della provincia di Vicenza 03/04/2019 (dep. 23/04/2019), All. 1, p. 13 di fonti/Accordo_territoriale_Comuni_Provincia_Vicenza.pdf; trascrizione dati-fasce-e-verifica-fonti.md §2, riscontrata 21/21 con CanoneConcordatoVI.',
+    fasce: { // euro/mq al mese
+      AZZURRA:          { inferiore:[2.5,4.0], medio:[3.0,5.0], superiore:[3.5,5.5] },
+      GIALLA:           { inferiore:[2.5,4.5], medio:[3.5,5.5], superiore:[4.5,7.0] },
+      THIENE_CENTRO:    { inferiore:[3.5,5.5], medio:[4.5,7.0], superiore:[5.0,8.0] },
+      THIENE_PERIFERIA: { inferiore:[2.5,4.5], medio:[3.5,5.5], superiore:[4.5,7.0] },
+      ARANCIONE:        { inferiore:[3.0,5.5], medio:[3.5,7.0], superiore:[4.0,8.0] },
+      VERDE:            { inferiore:[2.5,4.0], medio:[3.0,5.0], superiore:[3.5,6.0] },
+      BIANCA:           { inferiore:[3.5,5.5], medio:[4.5,7.0], superiore:[5.0,8.0] }
+    },
+    coeffIstat2022: 1.069,
+    coeffIstat2022Fonte: 'APE-Confedilizia Vicenza, comunicazione del 07/10/2022 (prot. 0018481 del 10/10/2022): 100% della variazione ISTAT aprile 2019–aprile 2022 (+6,9%).',
+    // Elenchi da dati-regole-corpo-provincia.md e dati-elenchi-comuni-sotto10000.md (110 comuni, verificati sul PDF). Vicenza esclusa (Accordo proprio).
+    comuni: {
+      AZZURRA: { sotto10k: ['Agugliaro','Albettone','Asigliano Veneto','Barbarano Mossano','Campiglia dei Berici','Cartigliano','Castegnero','Longare','Montegalda','Montegaldella','Nanto','Noventa Vicentina','Orgiano','Pojana Maggiore','Sossano','Val Liona','Villaga','Zovencedo'], sopra10k: [] },
+      GIALLA: { sotto10k: ['Bolzano Vicentino','Breganze','Bressanvido','Colceresa','Grisignano di Zocco','Grumolo delle Abbadesse','Marano Vicentino','Montecchio Precalcino','Monticello Conte Otto','Mussolente','Nove','Pianezze','Pozzoleone','Quinto Vicentino','Rossano Veneto','Sandrigo','Santorso','San Vito Leguzzano','Sarcedo','Schiavon','Villaverla','Zanè'],
+                sopra10k: ['Caldogno','Camisano Vicentino','Cassola','Dueville','Isola Vicentina','Malo','Marostica',"Romano d'Ezzelino",'Rosà','Tezze sul Brenta','Thiene','Torri di Quartesolo'] },
+      ARANCIONE: { sotto10k: ['Alonte','Altissimo','Arcugnano','Brendola','Brogliano','Castelgomberto','Costabissara','Crespadoro','Gambellara','Gambugliano','Montebello Vicentino','Monte di Malo','Monteviale','Montorso Vicentino','Nogarole Vicentino','Recoaro Terme','San Pietro Mussolino','Sarego','Sovizzo','Trissino','Zermeghedo'],
+                   sopra10k: ['Altavilla Vicentina','Arzignano','Chiampo','Cornedo Vicentino','Creazzo','Lonigo','Montecchio Maggiore'] },
+      VERDE: { sotto10k: ['Arsiero','Caltrano','Calvene','Carrè','Chiuppano','Cogollo del Cengio','Fara Vicentino','Laghi','Lastebasse','Lugo di Vicenza','Lusiana Conco','Pedemonte','Piovene Rocchette','Posina','Pove del Grappa','Salcedo','Solagna','Tonezza del Cimone','Torrebelvicino','Valbrenta','Valdastico','Valli del Pasubio',"Velo d'Astico",'Zugliano'], sopra10k: [] },
+      BIANCA: { sotto10k: ['Asiago','Enego','Foza','Gallio','Roana','Rotzo'], sopra10k: [] }
+    },
+    avvertenzeComune: {
+      'Cartigliano': "Nell'intestazione del protocollo integrativo del 10/07/2024 compare in zona Gialla; qui vale l'Accordo 2019 (zona Azzurra).",
+      'Sarcedo': "Nell'intestazione del protocollo integrativo del 10/07/2024 compare sia in zona Gialla sia in zona Verde; qui vale l'Accordo 2019 (zona Gialla).",
+      'San Vito Leguzzano': 'Grafia del PDF dell\u2019Accordo; nome ufficiale del Comune: San Vito di Leguzzano.',
+      'Gambugliano': 'Dal 2024 fuso nel Comune di Sovizzo (ISTAT, novità 2024); l\u2019Accordo 2019 lo elenca ancora separato.'
+    },
+    esclusi: 'Vicenza (Accordo proprio), Bassano del Grappa, Schio e Valdagno (Accordi territoriali propri) non sono tra i 110 comuni dell\u2019Accordo provincia.'
+  },
+
+  // Allegato 3 città (p. 55) e Allegato 2 provincia (p. 15, trascrizione dati-punteggi-provincia-p15.md): schemi identici in ogni voce
+  punteggio: {
+    tipologia: { casa: 3, fino14: 2, oltre14: 1 },
+    eta: { '0-15': 2, '16-35': 1, 'oltre35': 0 },
+    etaNota: 'Età 16–35 anni = 1 punto: stampato e leggibile nell\u2019Allegato 2, p. 15, Accordo provincia; illeggibile sulla scansione della città, dove il valore è confermato dal calcolatore ufficiale del Comune di Vicenza (prova del 27/12/2026).',
+    fonte: 'Città: Allegato 3, p. 55, Accordo Comune di Vicenza. Provincia: Allegato 2, p. 15, Accordo provincia (schema identico).',
+    accessori: [[10,5],[7,4],[4,3],[2,2],[1,1],[0,0]],
+    soglie: { superiore: 6, medio: 3 }
+  },
+
+  superficie: { // Titolo A punto 7, identico per città e provincia
+    garage: 0.50, postoAutoComune: 0.20, balconiCantine: 0.25, scoperta: 0.15, verdeCondominiale: 0.10,
+    coeff: [[70, 1.00], [46, 1.10], [0, 1.20]]
+  },
+
+  maggiorazioni: { // Titolo A punti 8–11; cumulo per SOMMA (interpretazione decisa da Marco il 27/12/2026)
+    durata: { 3: 0, 4: 2, 5: 3, 6: 4 },
+    arredo: { nessuno: 0, semi: 5, completoRecente: 15, completoMedio: 10, completoVecchio: 5 },
+    art2: 2
+  },
+
+  fisco: {
+    cedolareLibero: 0.21,
+    cedolareConcordato: 0.10,
+    cedolareFonte: 'Art. 3 c. 2 D.Lgs. 23/2011; art. 9 c. 2-bis DL 47/2014; scheda AdE «Cedolare secca – Che cos\u2019è» e Guida affitti AdE (verifica 27/12/2026).',
+    regime2027: { attivo: false, concordato: 0.05, under36: 0.01,
+      nota: 'Legge di bilancio 2027, nuovo art. 360-quinquies TUIR: approvata alla Camera il 22/12/2026, voto finale del Senato atteso entro il 30/12/2026. Da attivare solo dopo la pubblicazione in Gazzetta Ufficiale.' },
+    forfaitIrpef: 0.95,
+    riduzioneAta: 0.30,          // art. 8 L. 431/1998: reddito IRPEF e base del registro, solo comuni ad alta tensione abitativa
+    registro: 0.02, registroMinimo: 67, quotaLocatore: 0.5,
+    registroFonte: 'Scheda AdE «Registrazione di un nuovo contratto – Quanto si paga» (verifica 27/12/2026).',
+    rivalutazioneRendita: 1.05, moltiplicatoreImu: 160, riduzioneImuConcordato: 0.75,
+    imuVicenza: { libero: 1.06, concordato: 0.66,
+      fonte: 'Prospetto aliquote IMU 2026 del Comune di Vicenza, delibera C.C. n. 135 del 22/12/2025; Guida IMU 2026. Concordato: art. 2 c. 3 L. 431/98, conduttore residente, contratto registrato, attestazione di rispondenza.' },
+    plusvalenza: 0.26,
+    plusvalenzaFonte: 'Art. 244 D.Lgs. 117/2026 (ex art. 1 c. 496 L. 266/2005), vigente dal 01/01/2027; scheda AdE «Tassazione plusvalenze immobiliari».'
+  },
+
+  comuniAta: ['VICENZA', 'Arzignano'],   // delibera CIPE 87/2003, G.U. n. 40 del 18/02/2004 (provincia di Vicenza: Arzignano, Bassano, Schio, Valdagno, Vicenza)
+  ataFonte: 'Delibera CIPE 13/11/2003 n. 87, G.U. n. 40 del 18/02/2004, Allegato A, Veneto.',
+  emergenzaFonte: 'Ordinanza del Commissario delegato n. 4 del 24/11/2010, Allegato A (alluvione 31/10–02/11/2010; stato di emergenza deliberato il 05/11/2010): tutti i 110 comuni dell\u2019Accordo provincia compresi. Lettura dell\u2019Agenzia delle Entrate: Risposta 160/2023. Cautela: il DL 162/2019 ha riscritto la norma riferendo il quinquennio alla legge di conversione del 2020; letta alla lettera, escluderebbe l\u2019alluvione 2010.'
+};
+
+
+/* Importato da 02-vendere-o-affittare/src/motore.js. Non modificare. */
+/* Motore di calcolo — funzioni pure, nessun accesso al DOM. Usa DATI (src/dati.js). */
+var Motore = (function () {
+  var D = (typeof DATI !== 'undefined') ? DATI : require('./dati.js');
+  var r2 = function (x) { return Math.round(x * 100) / 100; };
+  var num = function (x) { x = Number(x); return isFinite(x) && x > 0 ? x : 0; };
+
+  function superficie(s) {
+    var a = num(s.calpestabile), k = D.superficie;
+    var coeff = a >= 70 ? 1.00 : (a >= 46 ? 1.10 : 1.20);
+    var parti = {
+      calpestabile: a * coeff,
+      garage: num(s.garage) * k.garage,
+      postoAutoComune: num(s.postoAutoComune) * k.postoAutoComune,
+      balconiCantine: num(s.balconiCantine) * k.balconiCantine,
+      scoperta: Math.min(num(s.scoperta), a) * k.scoperta,
+      verdeCondominiale: num(s.verdeCondominiale) * k.verdeCondominiale
+    };
+    var tot = 0; for (var p in parti) tot += parti[p];
+    return { calpestabile: a, coeff: coeff, parti: parti, totale: r2(tot) };
+  }
+
+  function punteggio(p) {
+    var P = D.punteggio;
+    var tipo = P.tipologia[p.tipologia] || 0, eta = P.eta[p.eta] || 0;
+    var n = Math.max(0, Math.min(12, p.accessori | 0)), acc = 0;
+    for (var i = 0; i < P.accessori.length; i++) if (n >= P.accessori[i][0]) { acc = P.accessori[i][1]; break; }
+    var tot = tipo + eta + acc;
+    var sub = tot >= P.soglie.superiore ? 'superiore' : (tot >= P.soglie.medio ? 'medio' : 'inferiore');
+    return { tipo: tipo, eta: eta, accessori: acc, numAccessori: n, totale: tot, subfascia: sub, etaIncerta: p.eta === '16-35' };
+  }
+
+  function classeCitta(sup) {
+    var L = D.citta.limitiClassi;
+    for (var i = 0; i < L.length; i++) if (sup <= L[i]) return i;
+    return 4;
+  }
+
+  function maggiorazione(m) {
+    var M = D.maggiorazioni;
+    var d = M.durata[m.durata] || 0, a = M.arredo[m.arredo] || 0, x = m.art2 ? M.art2 : 0;
+    return { durata: d, arredo: a, art2: x, totale: d + a + x };   // SOMMA delle percentuali
+  }
+
+  function zonaProvincia(comune, thiene) {
+    var C = D.provincia.comuni;
+    for (var z in C) {
+      var sopra = C[z].sopra10k.indexOf(comune) >= 0, sotto = C[z].sotto10k.indexOf(comune) >= 0;
+      if (sopra || sotto) {
+        var chiave = (comune === 'Thiene') ? (thiene === 'periferia' ? 'THIENE_PERIFERIA' : 'THIENE_CENTRO') : z;
+        return { zona: z, chiave: chiave, sopra10k: sopra };
+      }
+    }
+    return null;
+  }
+
+  /* Fascia del canone concordato (contratto agevolato 3+2), mensile. */
+  function fascia(q) {
+    var sup = superficie(q.superficie), pt = punteggio(q.punteggio);
+    var sub = q.subfasciaManuale || pt.subfascia;
+    var mg = maggiorazione(q.maggiorazioni || {});
+    var f = 1 + mg.totale / 100, out = { superficie: sup, punteggio: pt, subfascia: sub, subfasciaManuale: !!q.subfasciaManuale, maggiorazione: mg };
+    if (q.area === 'citta') {
+      var c = classeCitta(sup.totale), v = D.citta.fasce[q.zona][sub][c];
+      var mul = c === 4 ? sup.totale : 1;
+      out.classe = D.citta.classi[c]; out.unita = c === 4 ? 'euro/mq al mese × superficie' : 'canone mensile complessivo';
+      out.valoriTabella = v;
+      out.base = { min: r2(v[0] * mul * f), max: r2(v[1] * mul * f) };
+      var k = D.citta.coeffOsservatoComune;
+      // oltre 120 mq il Comune arrotonda prima l'euro/mq aggiornato a due decimali (prova del 27/12/2026: 4,00–6,28 euro/mq)
+      out.osservato = c === 4 ? { min: r2(r2(v[0] * k) * mul * f), max: r2(r2(v[1] * k) * mul * f) } : { min: r2(v[0] * k * f), max: r2(v[1] * k * f) };
+      out.baseDichiarata = 'base 2019';
+    } else {
+      var zp = zonaProvincia(q.comune, q.thiene);
+      if (!zp) return { errore: 'Comune non presente nell\u2019Accordo provincia' };
+      var w = D.provincia.fasce[zp.chiave][sub];
+      var ki = q.baseProvincia === '2022' ? D.provincia.coeffIstat2022 : 1;
+      out.zona = zp; out.unita = 'euro/mq al mese × superficie'; out.valoriTabella = w;
+      out.base = { min: r2(w[0] * ki * sup.totale * f), max: r2(w[1] * ki * sup.totale * f) };
+      out.baseDichiarata = q.baseProvincia === '2022' ? 'aggiornamento ISTAT 2022 (×1,069)' : 'base 2019';
+    }
+    return out;
+  }
+
+  /* Esito del controllo di un canone contro la fascia. */
+  function controlloFascia(canone, fx) {
+    if (!fx || fx.errore || !(canone > 0)) return { stato: 'nd' };
+    if (canone >= fx.base.min && canone <= fx.base.max) return { stato: 'dentro' };
+    if (fx.osservato && canone >= fx.osservato.min && canone <= fx.osservato.max) return { stato: 'solo-osservato' };
+    return { stato: 'fuori' };
+  }
+
+  function statoComune(area, comune, emergenza) {
+    var ata = area === 'citta' || D.comuniAta.indexOf(comune) >= 0;
+    return { ata: ata, cedolareConcordato10: ata || !!emergenza, motivo: ata ? 'alta tensione abitativa (CIPE)' : (emergenza ? 'stato di emergenza 2010 (interruttore attivo)' : 'nessuna agevolazione di cedolare') };
+  }
+
+  /* Un anno di affitto. regime: 'libero' | 'concordato'. Restituisce entrambe le tassazioni. */
+  function annoAffitto(q) {
+    var F = D.fisco, mesi = Math.max(0, Math.min(12, 12 - (Number(q.mesiSfitto) || 0)));
+    var canone = num(q.canoneMensile), contratto = canone * 12, incassato = canone * mesi;
+    var conc = q.regime === 'concordato', ata = !!q.ata;
+    var renditaRiv = num(q.rendita) * F.rivalutazioneRendita * mesi / 12;
+    // IMU
+    var aliq = num(q.aliquotaImu) / 100, baseImu = num(q.rendita) * F.rivalutazioneRendita * F.moltiplicatoreImu;
+    var imu = baseImu * aliq * (conc ? F.riduzioneImuConcordato : 1);
+    var costi = num(q.condominio) + num(q.manutenzione) + num(q.assicurazione);
+    // cedolare
+    var rateCed = conc ? (q.cedolare10 ? F.cedolareConcordato : F.cedolareLibero) : F.cedolareLibero;
+    var cedolare = Math.max(incassato, renditaRiv) * rateCed;
+    // IRPEF ordinaria
+    var redditoIrpef = Math.max(incassato * F.forfaitIrpef * (conc && ata ? 1 - F.riduzioneAta : 1), renditaRiv);
+    var irpef = redditoIrpef * (num(q.irpefMarginale) / 100);
+    var baseReg = contratto * (conc && ata ? 1 - F.riduzioneAta : 1);
+    var registro = (q.primoAnno ? Math.max(F.registroMinimo, baseReg * F.registro) : baseReg * F.registro) * F.quotaLocatore;
+    var comune = incassato - imu - costi;
+    return {
+      incassato: r2(incassato), contratto: r2(contratto), imu: r2(imu), costi: r2(costi),
+      cedolare: { aliquota: rateCed, imposta: r2(cedolare), netto: r2(comune - cedolare) },
+      irpef: { reddito: r2(redditoIrpef), imposta: r2(irpef), registro: r2(registro), netto: r2(comune - irpef - registro) }
+    };
+  }
+
+  function vendita(q) {
+    var F = D.fisco, v = num(q.valore);
+    var provv = v * num(q.provvigionePct) / 100, costiTx = provv + num(q.altriCosti);
+    var anni = Number(q.anniPossesso);
+    var esente = null;
+    if (q.provenienza === 'successione') esente = 'immobile acquisito per successione';
+    else if (q.abitazionePrincipale) esente = 'abitazione principale del cedente o dei familiari per la maggior parte del periodo';
+    else if (anni >= 5) esente = 'possesso superiore a cinque anni';
+    var plus = esente ? 0 : Math.max(0, v - num(q.costoFiscale));
+    var sost = plus * F.plusvalenza, irp = plus * num(q.irpefMarginale) / 100;
+    return { valore: r2(v), provvigione: r2(provv), costiTransazione: r2(costiTx), esenzione: esente,
+             plusvalenza: r2(plus), sostitutiva: r2(sost), irpef: r2(irp),
+             nettoSostitutiva: r2(v - costiTx - sost), nettoIrpef: r2(v - costiTx - irp) };
+  }
+
+  /* Confronto su orizzonte: primo anno con minimo del registro, anni successivi senza. */
+  function confronto(q) {
+    var anni = q.anni === 10 ? 10 : 5, serie = { libero: [], concordato: [] }, tot = { libero: 0, concordato: 0 };
+    ['libero', 'concordato'].forEach(function (via) {
+      var p = q[via]; if (!p) return;
+      for (var i = 1; i <= anni; i++) {
+        var a = annoAffitto(Object.assign({}, p, { regime: via, primoAnno: i === 1 }));
+        var n = p.tassazione === 'irpef' ? a.irpef.netto : a.cedolare.netto;
+        tot[via] = r2(tot[via] + n); serie[via].push(tot[via]);
+      }
+    });
+    var pareggio = {};
+    ['libero', 'concordato'].forEach(function (via) {
+      var s = serie[via]; pareggio[via] = null;
+      for (var i = 0; i < s.length; i++) if (s[i] >= q.nettoVendita) { pareggio[via] = i + 1; break; }
+      if (pareggio[via] === null && s.length) {
+        var annuo = s.length > 1 ? s[s.length - 1] - s[s.length - 2] : s[0];
+        pareggio[via] = annuo > 0 ? { oltre: true, stima: Math.ceil(s.length + (q.nettoVendita - s[s.length - 1]) / annuo) } : { mai: true };
+      }
+    });
+    return { anni: anni, serie: serie, totali: tot, vendita: q.nettoVendita, pareggio: pareggio };
+  }
+
+  return { superficie: superficie, punteggio: punteggio, classeCitta: classeCitta, maggiorazione: maggiorazione,
+           zonaProvincia: zonaProvincia, fascia: fascia, controlloFascia: controlloFascia, statoComune: statoComune,
+           annoAffitto: annoAffitto, vendita: vendita, confronto: confronto, r2: r2 };
+})();
+
+</script>
+<script id="motore">/* Regole fiscali dell'acquisto — nuove in questo progetto (non presenti nei Progetti 1 e 2).
+   Valori normativi; da verificare sul caso concreto (avvertenza in pagina). */
+var FISCO_ACQUISTO = {
+  rivalutazioneRendita: 1.05,                  // art. 3 c. 48 L. 662/1996
+  coefficiente: { primaCasa: 110, altro: 120 }, // art. 52 c. 5 DPR 131/1986 (categoria A, esclusa A/10); prima casa: 110
+  registro: { primaCasa: 0.02, altro: 0.09, minimo: 1000 },  // Tariffa parte I, art. 1, DPR 131/1986 (D.Lgs. 23/2011)
+  fisseRegistro: { ipotecaria: 50, catastale: 50 },          // art. 10 c. 3 D.Lgs. 23/2011
+  iva: { primaCasa: 0.04, altro: 0.10, lusso: 0.22 },         // DPR 633/1972, Tab. A parte II n. 21, parte III n. 127-undecies; A/1, A/8, A/9: 22%
+  fisseIva: { registro: 200, ipotecaria: 200, catastale: 200 },
+  fonte: 'DPR 131/1986 (Tariffa parte I art. 1; art. 52 c. 5); art. 1 c. 497 L. 266/2005 (prezzo-valore); art. 10 D.Lgs. 23/2011; DPR 633/1972 Tab. A; scheda AdE «Agevolazioni prima casa».'
+};
+
+
+/* Motore della scheda «costo vero» — funzioni pure. Usa FISCO_ACQUISTO, Motore (Progetto 2), OHA e OHA_DATA (Progetto 1). */
+var CostoVero = (function () {
+  var F = FISCO_ACQUISTO;
+  var r2 = function (x) { return Math.round(x * 100) / 100; };
+  var vuoto = function (x) { return x === undefined || x === null || x === ''; };
+  var pos = function (x) { return typeof x === 'number' && isFinite(x) && x > 0; };
+
+  /* Validazione: restituisce l'elenco dei parametri essenziali mancanti o non validi. */
+  function valida(P) {
+    var e = [];
+    var req = function (cond, nome) { if (!cond) e.push(nome); };
+    var fonte = function (o, nome) {
+      if (!o) { e.push(nome); return; }
+      if (vuoto(o.fonte)) e.push(nome + '.fonte');
+      if (vuoto(o.periodo)) e.push(nome + '.periodo');
+    };
+    var intervallo = function (o, nome) {
+      fonte(o, nome);
+      if (o) { req(pos(o.min), nome + '.min'); req(pos(o.max) && o.max >= o.min, nome + '.max'); }
+    };
+    req(P && (P.contratto === 'vendita' || P.contratto === 'affitto'), 'contratto (vendita | affitto)');
+    if (!P) return e;
+    req(!vuoto(P.codiceGestionale), 'codiceGestionale');
+    req(/^https:\/\//.test(P.urlAnnuncio || ''), 'urlAnnuncio (https://…)');
+    req(!vuoto(P.comune), 'comune'); req(!vuoto(P.zona), 'zona');
+    req(pos(P.superficieCommerciale), 'superficieCommerciale');
+    req(!vuoto(P.tipologia), 'tipologia'); req(!vuoto(P.stato), 'stato');
+    req(typeof P.speseCondominialiMensili === 'number' && P.speseCondominialiMensili >= 0, 'speseCondominialiMensili');
+    req(P.ape && (P.ape.esistente === false || !vuoto(P.ape.classe)), 'ape (classe, oppure esistente: false)');
+    intervallo(P.omi, 'omi'); intervallo(P.borsino, 'borsino');
+    if (P.contratto === 'vendita') {
+      req(pos(P.prezzo), 'prezzo');
+      req(pos(P.renditaCatastale), 'renditaCatastale');
+      req(!vuoto(P.categoriaCatastale), 'categoriaCatastale');
+      req(P.venditore === 'privato' || P.venditore === 'impresa', 'venditore (privato | impresa)');
+      intervallo(P.notaio, 'notaio');
+      fonte(P.mutuo, 'mutuo');
+      if (P.mutuo) { req(pos(P.mutuo.tassoAnnuoPct), 'mutuo.tassoAnnuoPct'); req(pos(P.mutuo.anni), 'mutuo.anni'); req(pos(P.mutuo.quotaFinanziataPct) && P.mutuo.quotaFinanziataPct <= 100, 'mutuo.quotaFinanziataPct'); }
+      var I = P.investitore;
+      if (!I) e.push('investitore');
+      else {
+        fonte(I.canoneLibero, 'investitore.canoneLibero');
+        if (I.canoneLibero) req(pos(I.canoneLibero.mensile), 'investitore.canoneLibero.mensile');
+        req(I.concordato && I.concordato.area, 'investitore.concordato');
+        fonte(I.imu, 'investitore.imu');
+        if (I.imu) req(pos(I.imu.aliquotaLiberoPct) && pos(I.imu.aliquotaConcordatoPct), 'investitore.imu.aliquote');
+        req(typeof I.mesiSfitto === 'number', 'investitore.mesiSfitto');
+      }
+    } else if (P.contratto === 'affitto') {
+      req(pos(P.canoneMensile), 'canoneMensile');
+      req(pos(P.depositoMesi), 'depositoMesi');
+      fonte(P.prassiProvvigione, 'prassiProvvigione');
+      if (P.prassiProvvigione) req(!vuoto(P.prassiProvvigione.testo), 'prassiProvvigione.testo');
+    }
+    return e;
+  }
+
+  /* Imposte d'acquisto. Privato: prezzo-valore (registro sul valore catastale). Impresa: IVA come regime alternativo dichiarato. */
+  function imposte(P) {
+    var pc = !!P.primaCasa;
+    if (P.venditore === 'impresa') {
+      var lusso = /^A\/?(1|8|9)$/.test(P.categoriaCatastale.replace(/\s/g, ''));
+      var al = lusso ? F.iva.lusso : (pc ? F.iva.primaCasa : F.iva.altro);
+      var iva = r2(P.prezzo * al);
+      return { regime: 'iva', aliquota: al, base: P.prezzo, iva: iva, registro: F.fisseIva.registro, ipotecaria: F.fisseIva.ipotecaria, catastale: F.fisseIva.catastale,
+               totale: r2(iva + F.fisseIva.registro + F.fisseIva.ipotecaria + F.fisseIva.catastale) };
+    }
+    var coeff = pc ? F.coefficiente.primaCasa : F.coefficiente.altro;
+    var base = r2(P.renditaCatastale * F.rivalutazioneRendita * coeff);
+    var al2 = pc ? F.registro.primaCasa : F.registro.altro;
+    var registro = Math.max(F.registro.minimo, r2(base * al2));
+    return { regime: 'prezzo-valore', coefficiente: coeff, base: base, aliquota: al2, registro: registro, minimoApplicato: registro === F.registro.minimo && base * al2 < F.registro.minimo,
+             ipotecaria: F.fisseRegistro.ipotecaria, catastale: F.fisseRegistro.catastale,
+             totale: r2(registro + F.fisseRegistro.ipotecaria + F.fisseRegistro.catastale) };
+  }
+
+  /* Rata a rate costanti (ammortamento francese) su ipotesi dichiarate. */
+  function mutuo(prezzo, m) {
+    var cap = r2(prezzo * m.quotaFinanziataPct / 100), i = m.tassoAnnuoPct / 100 / 12, n = m.anni * 12;
+    var rata = i ? cap * i / (1 - Math.pow(1 + i, -n)) : cap / n;
+    return { capitale: cap, anticipo: r2(prezzo - cap), rata: r2(rata), mesi: n };
+  }
+
+  function acquisto(P) {
+    var t = imposte(P), mu = mutuo(P.prezzo, P.mutuo);
+    var ingresso = { min: r2(mu.anticipo + t.totale + P.notaio.min), max: r2(mu.anticipo + t.totale + P.notaio.max) };
+    return { imposte: t, mutuo: mu, notaio: { min: P.notaio.min, max: P.notaio.max },
+             ingresso: ingresso,                                    // anticipo + imposte + notaio; provvigione esclusa (definita per iscritto)
+             mensile: r2(mu.rata + P.speseCondominialiMensili) };   // rata + spese condominiali
+  }
+
+  /* Lettura da investitore: scenario su ipotesi dichiarate, non rendimento promesso. */
+  function investitore(P, acq) {
+    var I = P.investitore, sc = I.costiAnnui || {};
+    var stato = Motore.statoComune(I.concordato.area, I.concordato.comune, false);
+    var fx = Motore.fascia(I.concordato);
+    var investito = r2(P.prezzo + acq.imposte.totale + (P.notaio.min + P.notaio.max) / 2);
+    var anno = function (regime, canone) {
+      var a = Motore.annoAffitto({ regime: regime, canoneMensile: canone, mesiSfitto: I.mesiSfitto, rendita: P.renditaCatastale,
+        aliquotaImu: regime === 'concordato' ? I.imu.aliquotaConcordatoPct : I.imu.aliquotaLiberoPct,
+        condominio: P.speseCondominialiMensili * 12, manutenzione: sc.manutenzione || 0, assicurazione: sc.assicurazione || 0,
+        ata: stato.ata, cedolare10: stato.cedolareConcordato10 });
+      return { canone: canone, lordoPct: r2(canone * 12 / P.prezzo * 100), nettoPct: r2(a.cedolare.netto / investito * 100), netto: a.cedolare.netto, aliquotaCedolare: a.cedolare.aliquota, anno: a };
+    };
+    var out = { investito: investito, stato: stato, libero: anno('libero', I.canoneLibero.mensile), fascia: fx };
+    if (fx && !fx.errore) out.concordato = { min: anno('concordato', fx.base.min), max: anno('concordato', fx.base.max) };
+    return out;
+  }
+
+  /* Affitto: costo di ingresso e mensile; provvigione solo come prassi dichiarata, senza importo. Badge OHA-fit dal Progetto 1. */
+  function affitto(P) {
+    var dep = r2(P.canoneMensile * P.depositoMesi);
+    var fit = OHA.ownerFit(P.canoneMensile);
+    return { mensile: r2(P.canoneMensile + P.speseCondominialiMensili), deposito: dep, ingresso: r2(dep + P.canoneMensile),
+             oha: { fit: fit.inside.length > 0, dentro: fit.inside, alLimite: fit.near, locality: OHA_DATA.locality, effectiveDate: OHA_DATA.effectiveDate, verifiedDate: OHA_DATA.verifiedDate, roe: OHA_DATA.roe } };
+  }
+
+  /* Posizionamento: tre valori distinti, solo dentro/sotto/sopra l'intervallo. Mai fusi. */
+  function posizione(P) {
+    var v = P.contratto === 'vendita' ? P.prezzo / P.superficieCommerciale : P.canoneMensile / P.superficieCommerciale;
+    v = r2(v);
+    var dove = function (o) { return v < o.min ? 'sotto' : (v > o.max ? 'sopra' : 'dentro'); };
+    return { annuncio: v, unita: P.contratto === 'vendita' ? 'euro/mq' : 'euro/mq al mese',
+             omi: { min: P.omi.min, max: P.omi.max, fonte: P.omi.fonte, periodo: P.omi.periodo, posizione: dove(P.omi) },
+             borsino: { min: P.borsino.min, max: P.borsino.max, fonte: P.borsino.fonte, periodo: P.borsino.periodo, posizione: dove(P.borsino) } };
+  }
+
+  function calcola(P) {
+    var err = valida(P);
+    if (err.length) return { errori: err };
+    var out = { posizione: posizione(P) };
+    if (P.contratto === 'vendita') { out.acquisto = acquisto(P); out.investitore = investitore(P, out.acquisto); }
+    else out.affitto = affitto(P);
+    return out;
+  }
+
+  return { valida: valida, imposte: imposte, mutuo: mutuo, acquisto: acquisto, investitore: investitore, affitto: affitto, posizione: posizione, calcola: calcola, r2: r2 };
+})();
+
+</script>
+<script id="dati-versione">var VERSIONE_DATI = {"importatoIl":"2026-12-27","progetto1":{"repo":"01-oha-fit-checker","commit":"f17d2f1","modificheNonCommesse":false,"sha256":"a53e17975546a192","oha":{"locality":"IT073","effectiveDate":"2026-12-16","verifiedDate":"2026-12-27","roe":0.9079,"fonte":"DTMO OHA Rate Lookup, travel.dod.mil (dati-oha-verificati.md)"}},"progetto2":{"repo":"02-vendere-o-affittare","commit":"647d931","modificheNonCommesse":false,"sha256":"abd85964b185967c","verificatoIl":"27/12/2026","fonteCitta":"Accordo territoriale Comune di Vicenza 08/01/2019 (dep. 28/01/2019), All. 2 «Fasce di oscillazione», p. 54 di fonti/Accordo_Territoriale_Vicenza_completo_allegati_2019.pdf; trascrizione dati-fasce-citta-da-allegati.md, riscontrata 90/90 con la tabella del sito del Comune.","fonteProvincia":"Accordo territoriale Comuni della provincia di Vicenza 03/04/2019 (dep. 23/04/2019), All. 1, p. 13 di fonti/Accordo_territoriale_Comuni_Provincia_Vicenza.pdf; trascrizione dati-fasce-e-verifica-fonti.md §2, riscontrata 21/21 con CanoneConcordatoVI."}};</script>
+<script id="ui">/* Rendering della scheda: nessun calcolo qui, solo presentazione dei risultati del motore. */
+(function () {
+  var P = PARAMETRI, app = document.getElementById('app');
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+  // separatore delle migliaia anche a 4 cifre (1.848), che Intl it-IT ometterebbe
+  var nf = function (d) { return { format: function (x) { var p = Number(x).toFixed(d).split('.'); return p[0].replace(/\B(?=(\d{3})+(?!\d))/g, '.') + (p[1] ? ',' + p[1] : ''); } }; };
+  var eur = function (x, d) { return nf(d == null ? 0 : d).format(x) + '\u00a0€'; };
+  var eur2 = function (x) { return eur(x, 2); };
+  var pct = function (x) { return nf(2).format(x) + '%'; };
+  var dm = vendita0() ? 0 : 2;
+  function vendita0() { return PARAMETRI.contratto === 'vendita'; }
+  var mq = function (x, u) { return nf(dm).format(x) + (u ? '\u00a0' + u : ''); };
+  var fonte = function (o) { return '<small>Fonte: ' + esc(o.fonte) + ' · periodo: ' + esc(o.periodo) + '</small>'; };
+  var oggi = new Date().toLocaleDateString('it-IT');
+  var R = CostoVero.calcola(P);
+
+  if (R.errori) {
+    document.getElementById('h1').textContent = 'Scheda non generabile';
+    app.innerHTML = '<section class="errori" role="alert"><h2>Parametri essenziali mancanti o senza fonte</h2>'
+      + '<p>La scheda non mostra numeri finché questi campi del blocco PARAMETRI non sono compilati:</p><ul class="list">'
+      + R.errori.map(function (e) { return '<li><code>' + esc(e) + '</code></li>'; }).join('') + '</ul></section>';
+    return altezza();
+  }
+
+  var vendita = P.contratto === 'vendita';
+  document.getElementById('h1').textContent = 'Quanto costa davvero ' + (vendita ? 'comprarla' : 'prenderla in affitto');
+  document.getElementById('sub').textContent = P.tipologia + ' a ' + P.comune + ', ' + P.zona + ' · annuncio ' + P.codiceGestionale;
+  var h = [];
+
+  // --- Pannello scuro: dati dell'annuncio e ipotesi dichiarate ---
+  var dd = function (t, v) { return '<div><dt>' + t + '</dt><dd>' + v + '</dd></div>'; };
+  h.push('<section class="panel" aria-labelledby="t-dati"><h2 id="t-dati">Dati dell’annuncio e ipotesi dichiarate</h2><dl class="dl">');
+  h.push(dd(vendita ? 'Prezzo richiesto' : 'Canone mensile richiesto', vendita ? eur(P.prezzo) : eur(P.canoneMensile)));
+  h.push(dd('Superficie commerciale', nf(0).format(P.superficieCommerciale) + ' mq'));
+  h.push(dd('Comune e zona', esc(P.comune) + '<small>' + esc(P.zona) + '</small>'));
+  h.push(dd('Tipologia e stato', esc(P.tipologia) + '<small>' + esc(P.stato) + '</small>'));
+  h.push(dd('Classe energetica', P.ape.esistente ? esc(P.ape.classe) + '<small>da APE esistente</small>' : 'Non indicata<small>APE non disponibile: nessuna classe mostrata</small>'));
+  h.push(dd('Spese condominiali', eur(P.speseCondominialiMensili) + ' al mese'));
+  if (vendita) {
+    h.push(dd('Rendita catastale', eur2(P.renditaCatastale) + '<small>categoria ' + esc(P.categoriaCatastale) + '</small>'));
+    h.push(dd('Notaio (fascia)', eur(P.notaio.min) + ' – ' + eur(P.notaio.max) + fonte(P.notaio)));
+    h.push(dd('Mutuo (ipotesi)', nf(0).format(P.mutuo.quotaFinanziataPct) + '% del prezzo, ' + nf(2).format(P.mutuo.tassoAnnuoPct) + '% annuo fisso, ' + P.mutuo.anni + ' anni' + fonte(P.mutuo)));
+    h.push(dd('Canone libero (ipotesi)', eur(P.investitore.canoneLibero.mensile) + ' al mese' + fonte(P.investitore.canoneLibero)));
+  } else {
+    h.push(dd('Deposito cauzionale', nf(0).format(P.depositoMesi) + (P.depositoMesi === 1 ? ' mensilità' : ' mensilità')));
+  }
+  h.push(dd('Pagina dell’annuncio', '<a href="' + esc(P.urlAnnuncio) + '">' + esc(P.urlAnnuncio.replace(/^https:\/\//, '')) + '</a>'));
+  h.push('</dl><div class="actions no-print"><button type="button" class="btn btn-primary" id="stampa">Stampa o salva in PDF</button></div></section>');
+
+  // --- Foglio bianco ---
+  h.push('<section class="results" aria-label="Risultati">');
+  h.push('<p class="print-only sheet-note">Scheda generata il ' + oggi + ' · annuncio ' + esc(P.codiceGestionale) + ' · ' + esc(P.urlAnnuncio) + '</p>');
+
+  if (vendita) {
+    var A = R.acquisto, T = A.imposte;
+    h.push('<h2>Costo vero dell’acquisto</h2><div class="split">');
+    h.push('<div><p class="kicker">Da avere al rogito</p><span class="big">' + eur(A.ingresso.min) + ' – ' + eur(A.ingresso.max) + '</span><p class="sheet-note">Anticipo non finanziato, imposte e notaio. Provvigione esclusa.</p></div>');
+    h.push('<div><p class="kicker">Ogni mese</p><span class="big">' + eur2(A.mensile) + '</span><p class="sheet-note">Rata indicativa del mutuo e spese condominiali.</p></div></div>');
+    h.push('<div class="tbl-wrap"><table><thead><tr><th scope="col">Voce</th><th scope="col">Importo</th></tr></thead><tbody>');
+    h.push('<tr><td>Prezzo richiesto</td><td>' + eur(P.prezzo) + '</td></tr>');
+    h.push('<tr><td>Parte finanziata dal mutuo (ipotesi)<small>' + nf(0).format(P.mutuo.quotaFinanziataPct) + '% del prezzo</small></td><td>− ' + eur(A.mutuo.capitale) + '</td></tr>');
+    h.push('<tr class="strong"><td>Anticipo non finanziato</td><td>' + eur(A.mutuo.anticipo) + '</td></tr>');
+    if (T.regime === 'prezzo-valore') {
+      h.push('<tr><td>Imposta di registro ' + nf(0).format(T.aliquota * 100) + '%<small>Prezzo-valore: rendita ' + eur2(P.renditaCatastale) + ' × 1,05 × ' + T.coefficiente + ' = valore catastale ' + eur(T.base) + (T.minimoApplicato ? '; si applica il minimo di 1.000 €' : '') + '</small></td><td>' + eur(T.registro) + '</td></tr>');
+    } else {
+      h.push('<tr><td>IVA ' + nf(0).format(T.aliquota * 100) + '% (venditore impresa)<small>Regime alternativo dichiarato: base il prezzo. Registro in misura fissa.</small></td><td>' + eur(T.iva) + '</td></tr>');
+      h.push('<tr><td>Imposta di registro fissa</td><td>' + eur(T.registro) + '</td></tr>');
+    }
+    h.push('<tr><td>Imposta ipotecaria fissa</td><td>' + eur(T.ipotecaria) + '</td></tr><tr><td>Imposta catastale fissa</td><td>' + eur(T.catastale) + '</td></tr>');
+    h.push('<tr class="strong"><td>Totale imposte' + (P.primaCasa ? '<small>con agevolazioni prima casa, se ne ricorrono i requisiti</small>' : '<small>seconda casa o senza agevolazioni</small>') + '</td><td>' + eur(T.totale) + '</td></tr>');
+    h.push('<tr><td>Notaio<small>Fascia indicativa: le tariffe notarili sono libere, chiedete un preventivo scritto.</small></td><td>' + eur(A.notaio.min) + ' – ' + eur(A.notaio.max) + '</td></tr>');
+    h.push('<tr><td>Provvigione d’agenzia</td><td>Condizioni definite prima, insieme e per iscritto</td></tr>');
+    h.push('<tr><td>Rata mensile del mutuo (ipotesi)<small>' + eur(A.mutuo.capitale) + ' al ' + nf(2).format(P.mutuo.tassoAnnuoPct) + '% per ' + P.mutuo.anni + ' anni, rate costanti. Tasso ipotetico, non un’offerta di finanziamento.</small></td><td>' + eur2(A.mutuo.rata) + '</td></tr>');
+    h.push('</tbody></table></div>');
+
+    var I = R.investitore, F = I.fascia;
+    h.push('<h2>Lettura da investitore: scenario, non promessa</h2>');
+    h.push('<p class="sheet-note">Rendimenti calcolati sulle ipotesi dichiarate (canone, ' + P.investitore.mesiSfitto + ' mese/i di sfitto all’anno, IMU, costi, cedolare secca). Lordo: canone annuo su prezzo. Netto: incasso meno IMU, spese, costi e cedolare, su ' + eur(I.investito) + ' (prezzo, imposte e notaio a metà fascia; provvigione esclusa). Non è un rendimento garantito.</p>');
+    h.push('<div class="tbl-wrap"><table><thead><tr><th scope="col">Scenario</th><th scope="col">Canone mensile</th><th scope="col">Lordo</th><th scope="col">Netto stimato</th></tr></thead><tbody>');
+    var riga = function (n, s, nota) { return '<tr><td>' + n + '<small>' + nota + '</small></td><td>' + eur2(s.canone) + '</td><td>' + pct(s.lordoPct) + '</td><td>' + pct(s.nettoPct) + '<small>' + eur(s.netto) + ' l’anno</small></td></tr>'; };
+    h.push(riga('Canone libero (4+4)', I.libero, 'cedolare ' + nf(0).format(I.libero.aliquotaCedolare * 100) + '% · ' + esc(P.investitore.canoneLibero.fonte)));
+    if (I.concordato) {
+      var nc = 'cedolare ' + nf(0).format(I.concordato.min.aliquotaCedolare * 100) + '% · Accordo territoriale, ' + esc(F.classe || '') + ', subfascia ' + F.subfascia + ', ' + F.baseDichiarata;
+      h.push(riga('Concordato 3+2, minimo di fascia', I.concordato.min, nc));
+      h.push(riga('Concordato 3+2, massimo di fascia', I.concordato.max, nc));
+    } else h.push('<tr><td colspan="4">Concordato non calcolabile: ' + esc(F && F.errore || 'dati mancanti') + '</td></tr>');
+    h.push('</tbody></table></div>');
+    if (F && F.osservato) h.push('<p class="sheet-note">Il calcolatore del Comune di Vicenza applica un aggiornamento alle fasce 2019: ' + eur2(F.osservato.min) + ' – ' + eur2(F.osservato.max) + ' al mese. Qui il rendimento usa la base 2019 dell’Accordo.</p>');
+  } else {
+    var Af = R.affitto, O = Af.oha;
+    h.push('<h2>Costo vero dell’affitto</h2><div class="split">');
+    h.push('<div><p class="kicker">Ogni mese</p><span class="big">' + eur(Af.mensile) + '</span><p class="sheet-note">Canone ' + eur(P.canoneMensile) + ' e spese condominiali ' + eur(P.speseCondominialiMensili) + '. Utenze escluse.</p></div>');
+    h.push('<div><p class="kicker">All’ingresso</p><span class="big">' + eur(Af.ingresso) + '</span><p class="sheet-note">Deposito ' + eur(Af.deposito) + ' e primo canone. Provvigione esclusa.</p></div></div>');
+    h.push('<div class="tbl-wrap"><table><tbody><tr><td>Provvigione d’agenzia<small>' + esc(P.prassiProvvigione.testo) + '<br>Fonte: ' + esc(P.prassiProvvigione.fonte) + ' · ' + esc(P.prassiProvvigione.periodo) + '</small></td><td>Condizioni definite prima, insieme e per iscritto</td></tr></tbody></table></div>');
+
+    h.push('<h2>OHA-fit</h2>');
+    var gr = function (list, dep) {
+      return list.filter(function (x) { return x.hasDependents === dep; }).map(function (x) {
+        var b = OHA_DATA.bands.filter(function (y) { return y.id === x.band; })[0]; return b.grades.join(', ');
+      }).join(' · ') || '—';
+    };
+    if (O.fit) {
+      h.push('<p><span class="badge">OHA-fit</span></p>');
+      h.push('<p class="lang" lang="en"><b>EN</b> — The rent of ' + eur(P.canoneMensile) + ' is within the OHA rent cap for Vicenza (' + O.locality + ') for these pay grades.<br>With dependents: ' + gr(O.dentro, true) + '<br>Without dependents: ' + gr(O.dentro, false) + '</p>');
+      h.push('<p class="lang"><b>IT</b> — Il canone di ' + eur(P.canoneMensile) + ' sta dentro il tetto OHA di Vicenza (' + O.locality + ') per questi gradi.<br>Con familiari: ' + gr(O.dentro, true) + '<br>Senza familiari: ' + gr(O.dentro, false) + '</p>');
+    } else {
+      h.push('<p><span class="badge no">Fuori dai tetti OHA</span></p><p class="lang" lang="en"><b>EN</b> — The rent is above every OHA rent cap for ' + O.locality + '.</p><p class="lang"><b>IT</b> — Il canone supera tutti i tetti OHA di ' + O.locality + '.</p>');
+    }
+    if (O.alLimite.length) h.push('<p class="sheet-note">Al limite, entro il 5% sopra il tetto / within 5% above the cap: con familiari ' + gr(O.alLimite, true) + '; senza familiari ' + gr(O.alLimite, false) + '.</p>');
+    h.push('<p class="sheet-note">Tetti DTMO in vigore dal ' + new Date(O.effectiveDate).toLocaleDateString('it-IT') + ', verificati il ' + new Date(O.verifiedDate).toLocaleDateString('it-IT') + ', cambio ' + nf(4).format(O.roe) + ' €/$. I tetti cambiano con il cambio: verificare con l’Housing Office / confirm with the Housing Office.</p>');
+  }
+
+  // --- Posizionamento: tre valori distinti ---
+  var Ps = R.posizione, u = Ps.unita;
+  var dove = { dentro: 'dentro l’intervallo', sotto: 'sotto il minimo dell’intervallo', sopra: 'sopra il massimo dell’intervallo' };
+  h.push('<h2>Posizionamento rispetto ai riferimenti pubblici</h2><div class="pos3">');
+  h.push('<div><p class="kicker">Annuncio</p><span class="v">' + mq(Ps.annuncio, u) + '</span><small>' + (vendita ? 'prezzo' : 'canone') + ' / superficie commerciale</small></div>');
+  h.push('<div><p class="kicker">OMI</p><span class="v">' + mq(Ps.omi.min, '') + '\u2009–\u2009' + mq(Ps.omi.max, u) + '</span><small>' + esc(Ps.omi.fonte) + ' · ' + esc(Ps.omi.periodo) + '</small><small><b>Annuncio ' + dove[Ps.omi.posizione] + '</b></small></div>');
+  h.push('<div><p class="kicker">Borsino CCIAA Vicenza</p><span class="v">' + mq(Ps.borsino.min, '') + '\u2009–\u2009' + mq(Ps.borsino.max, u) + '</span><small>' + esc(Ps.borsino.fonte) + ' · ' + esc(Ps.borsino.periodo) + '</small><small><b>Annuncio ' + dove[Ps.borsino.posizione] + '</b></small></div></div>');
+  h.push('<p class="sheet-note">I tre valori restano separati: OMI e Borsino usano metodi, zone e periodi diversi e non vengono mediati. La posizione dice solo se il valore dell’annuncio cade dentro o fuori ciascun intervallo, non se il prezzo è giusto.</p>');
+
+  // --- Avvertenze ---
+  h.push('<h2>Avvertenze</h2><ul class="list">');
+  h.push('<li>Valori indicativi, calcolati sulle ipotesi dichiarate in questa scheda; non sono consulenza fiscale né offerta di finanziamento.</li>');
+  if (vendita) h.push('<li>Imposte da verificare sul caso concreto con il notaio: requisiti prima casa, pertinenze, regime del venditore, eventuale credito d’imposta.</li>');
+  h.push('<li>La classe energetica è riportata solo se risulta da un APE esistente.</li>');
+  h.push('<li>La scheda contiene solo dati dell’annuncio pubblico; nessun dato del venditore o del proprietario.</li>');
+  h.push('<li>Tabelle importate: OHA ' + esc(VERSIONE_DATI.progetto1.oha.locality) + ' (Progetto 1, ' + esc(VERSIONE_DATI.progetto1.commit) + '); Accordi territoriali e fiscalità della locazione (Progetto 2, ' + esc(VERSIONE_DATI.progetto2.commit) + ', verificato il ' + esc(VERSIONE_DATI.progetto2.verificatoIl) + ')' + (vendita ? '. Imposte d’acquisto: ' + esc(FISCO_ACQUISTO.fonte) : '') + '.</li>');
+  h.push('</ul><p class="sheet-note">Giuliato&amp;Battistin agenzia immobiliare · Corso SS. Felice e Fortunato 29, 36100 Vicenza · mgiuliato@giuliatobattistin.it</p>');
+  h.push('</section>');
+
+  app.innerHTML = h.join('');
+  document.getElementById('stampa').addEventListener('click', function () { window.print(); });
+  altezza();
+
+  // Altezza dinamica nell'iframe — stesso protocollo delle utility pubblicate
+  function altezza() {
+    if (window.parent === window) return;
+    var last = 0;
+    var send = function () {
+      var height = Math.ceil(document.body.getBoundingClientRect().height);
+      if (height && height !== last) { last = height; window.parent.postMessage({ source: 'gb-calcolatore', type: 'height', height: height }, '*'); }
+    };
+    if ('ResizeObserver' in window) new ResizeObserver(send).observe(document.body);
+    window.addEventListener('load', send); send();
+  }
+})();
+</script>
+</body>
+</html>
