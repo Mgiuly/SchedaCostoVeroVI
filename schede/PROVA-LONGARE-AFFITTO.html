@@ -145,7 +145,7 @@ td small{display:block;color:var(--sheet-muted);font-weight:400}
 }
 .results>h2:first-of-type{padding-top:0;border-top:0}
 .pos3 .v{white-space:nowrap;font-size:18px}
-@media print{.results h2{break-after:avoid}.results>h2:first-of-type{break-before:page}}
+@media print{.results h2{break-after:avoid}}
 .btn{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .panel h2,.results h2{text-wrap:balance}
 .panel a{text-underline-offset:3px;transition:color .2s ease}@media (hover:hover) and (pointer:fine){.panel a:hover{color:#fff}}
@@ -153,6 +153,19 @@ td small{display:block;color:var(--sheet-muted);font-weight:400}
 .skip:focus{top:var(--space-2)}
 #app:focus{outline:none}
 @media print{.skip{display:none}}
+.grado{white-space:nowrap}
+@media print{
+  html{color-scheme:light;background:#fff}
+  body{font-size:9.5pt;line-height:1.45}
+  .page-head{margin-bottom:16px}.page-head h1{font-size:20pt}
+  .dl{grid-template-columns:repeat(3,1fr);gap:8px 16px}
+  .panel h2{margin-bottom:8px;padding-bottom:8px}
+  .results h2{padding-top:16px}
+  .split{grid-template-columns:1fr 1fr}.split>div{padding:12px 16px}.split .big{font-size:17pt;white-space:nowrap}
+  .pos3{grid-template-columns:repeat(3,minmax(0,1fr))}.pos3 .v{font-size:10pt}.pos3 .kicker{font-size:8pt;letter-spacing:.06em}
+  table{font-size:9.5pt}th,td{padding:6px 8px}
+  .list li{break-inside:avoid}
+}
 
 </style>
 </head>
@@ -851,7 +864,7 @@ var CostoVero = (function () {
     h.push('<h2>OHA-fit</h2>');
     var gr = function (list, dep) {
       return list.filter(function (x) { return x.hasDependents === dep; }).map(function (x) {
-        var b = OHA_DATA.bands.filter(function (y) { return y.id === x.band; })[0]; return b.grades.join(', ');
+        var b = OHA_DATA.bands.filter(function (y) { return y.id === x.band; })[0]; return b.grades.map(function (g) { return '<span class="grado">' + g + '</span>'; }).join(', ');
       }).join(' · ') || '—';
     };
     if (O.fit) {
@@ -880,7 +893,7 @@ var CostoVero = (function () {
   if (vendita) h.push('<li>Imposte da verificare sul caso concreto con il notaio: requisiti prima casa, pertinenze, regime del venditore, eventuale credito d’imposta.</li>');
   h.push('<li>La classe energetica è riportata solo se risulta da un APE esistente.</li>');
   h.push('<li>La scheda contiene solo dati dell’annuncio pubblico; nessun dato del venditore o del proprietario.</li>');
-  h.push('<li>Tabelle importate: OHA ' + esc(VERSIONE_DATI.progetto1.oha.locality) + ' (Progetto 1, ' + esc(VERSIONE_DATI.progetto1.commit) + '); Accordi territoriali e fiscalità della locazione (Progetto 2, ' + esc(VERSIONE_DATI.progetto2.commit) + ', verificato il ' + esc(VERSIONE_DATI.progetto2.verificatoIl) + ')' + (vendita ? '. Imposte d’acquisto: ' + esc(FISCO_ACQUISTO.fonte) : '') + '.</li>');
+  h.push('<li>Tabelle importate: OHA ' + esc(VERSIONE_DATI.progetto1.oha.locality) + ' (Progetto 1, ' + esc(VERSIONE_DATI.progetto1.commit) + '); Accordi territoriali e fiscalità della locazione (Progetto 2, ' + esc(VERSIONE_DATI.progetto2.commit) + ', verificato il ' + esc(VERSIONE_DATI.progetto2.verificatoIl) + ')' + (vendita ? '. Imposte d’acquisto: ' + esc(FISCO_ACQUISTO.fonte.replace(/\.$/, '')) : '') + '.</li>');
   h.push('</ul><p class="sheet-note">Giuliato&amp;Battistin agenzia immobiliare · Corso SS. Felice e Fortunato 29, 36100 Vicenza · mgiuliato@giuliatobattistin.it</p>');
   h.push('</section>');
 

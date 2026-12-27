@@ -26,10 +26,10 @@ const V = annuncio('PROVA-VI-VENDITA'), rv = C.calcola(V);
 is('V nessun errore', rv.errori, undefined);
 // Mutuo 80% di 185.000 = 148.000, 3%, 25 anni: rata = 148000·0,0025/(1−1,0025^−300)
 const i = 0.0025, rataAttesa = 148000 * i / (1 - Math.pow(1 + i, -300));
-eq('V capitale', rv.acquisto.mutuo.capitale, 148000); eq('V rata', rv.acquisto.mutuo.rata, Math.round(rataAttesa * 100) / 100); eq('V rata circa 701,84', rv.acquisto.mutuo.rata, 701.84, 0.01);
+eq('V capitale', rv.acquisto.mutuo.capitale, 148000); eq('V rata', rv.acquisto.mutuo.rata, Math.round(rataAttesa * 100) / 100); eq('V rata 701,83', rv.acquisto.mutuo.rata, 701.83);
 // Ingresso: anticipo 37.000 + imposte 1.948 + notaio 2.000–3.000
 eq('V ingresso min', rv.acquisto.ingresso.min, 40948); eq('V ingresso max', rv.acquisto.ingresso.max, 41948);
-eq('V mensile', rv.acquisto.mensile, 701.84 + 120, 0.01);
+eq('V mensile', rv.acquisto.mensile, 701.83 + 120);
 // Posizionamento 185.000 / 95 = 1.947,37 euro/mq: OMI 1.300–1.900 sopra, Borsino 1.500–2.100 dentro
 eq('V euro/mq', rv.posizione.annuncio, 1947.37); is('V OMI', rv.posizione.omi.posizione, 'sopra'); is('V Borsino', rv.posizione.borsino.posizione, 'dentro');
 // Investitore: lordo libero 750×12/185.000 = 4,86%

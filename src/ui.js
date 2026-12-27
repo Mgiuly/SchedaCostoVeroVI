@@ -102,7 +102,7 @@
     h.push('<h2>OHA-fit</h2>');
     var gr = function (list, dep) {
       return list.filter(function (x) { return x.hasDependents === dep; }).map(function (x) {
-        var b = OHA_DATA.bands.filter(function (y) { return y.id === x.band; })[0]; return b.grades.join(', ');
+        var b = OHA_DATA.bands.filter(function (y) { return y.id === x.band; })[0]; return b.grades.map(function (g) { return '<span class="grado">' + g + '</span>'; }).join(', ');
       }).join(' · ') || '—';
     };
     if (O.fit) {
@@ -131,7 +131,7 @@
   if (vendita) h.push('<li>Imposte da verificare sul caso concreto con il notaio: requisiti prima casa, pertinenze, regime del venditore, eventuale credito d’imposta.</li>');
   h.push('<li>La classe energetica è riportata solo se risulta da un APE esistente.</li>');
   h.push('<li>La scheda contiene solo dati dell’annuncio pubblico; nessun dato del venditore o del proprietario.</li>');
-  h.push('<li>Tabelle importate: OHA ' + esc(VERSIONE_DATI.progetto1.oha.locality) + ' (Progetto 1, ' + esc(VERSIONE_DATI.progetto1.commit) + '); Accordi territoriali e fiscalità della locazione (Progetto 2, ' + esc(VERSIONE_DATI.progetto2.commit) + ', verificato il ' + esc(VERSIONE_DATI.progetto2.verificatoIl) + ')' + (vendita ? '. Imposte d’acquisto: ' + esc(FISCO_ACQUISTO.fonte) : '') + '.</li>');
+  h.push('<li>Tabelle importate: OHA ' + esc(VERSIONE_DATI.progetto1.oha.locality) + ' (Progetto 1, ' + esc(VERSIONE_DATI.progetto1.commit) + '); Accordi territoriali e fiscalità della locazione (Progetto 2, ' + esc(VERSIONE_DATI.progetto2.commit) + ', verificato il ' + esc(VERSIONE_DATI.progetto2.verificatoIl) + ')' + (vendita ? '. Imposte d’acquisto: ' + esc(FISCO_ACQUISTO.fonte.replace(/\.$/, '')) : '') + '.</li>');
   h.push('</ul><p class="sheet-note">Giuliato&amp;Battistin agenzia immobiliare · Corso SS. Felice e Fortunato 29, 36100 Vicenza · mgiuliato@giuliatobattistin.it</p>');
   h.push('</section>');
 

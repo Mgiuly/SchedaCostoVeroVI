@@ -20,6 +20,7 @@ const css = readFileSync('src/stile.css', 'utf8'); let d = 0; for (const ch of c
 t('CSS con parentesi bilanciate', d === 0);
 t('movimento in hover solo con puntatore fine', !/^\.btn:hover\{transform/m.test(css) && /@media \(hover:hover\) and \(pointer:fine\)\{\.btn:hover\{transform/.test(css));
 t('prefers-reduced-motion presente', /prefers-reduced-motion:reduce/.test(css));
+t('stampa su fondo chiaro (niente margini neri)', /html\{color-scheme:light;background:#fff\}/.test(css));
 t('nessuna transition: all', !/transition:\s*all/.test(css));
 const ui = readFileSync('src/ui.js', 'utf8'), tpl = readFileSync('src/scheda.html', 'utf8');
 t('prassi USAG separata dalla provvigione d’agenzia', /Prassi di mercato per il personale USA/.test(ui) && /non tariffa dell’agenzia/.test(ui));

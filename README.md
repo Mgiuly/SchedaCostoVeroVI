@@ -34,7 +34,7 @@ Prezzo 185.000 €, 95 mq, rendita 800 €, A/2, venditore privato, prima casa.
 
 - Prezzo-valore: 800 × 1,05 × 110 = 92.400 €; registro 2% = 1.848 €; ipotecaria e catastale 50 + 50; totale imposte 1.948 €.
 - Stesso caso seconda casa (test): 800 × 1,05 × 120 = 100.800 €; registro 9% = 9.072 €; totale 9.172 €.
-- Mutuo 80% (148.000 €) al 3% per 25 anni: rata 701,84 €. Al rogito 40.948 – 41.948 € (anticipo 37.000 + imposte + notaio 2.000–3.000). Ogni mese 821,83 €.
+- Mutuo 80% (148.000 €) al 3% per 25 anni: rata 701,83 €. Al rogito 40.948 – 41.948 € (anticipo 37.000 + imposte + notaio 2.000–3.000). Ogni mese 821,83 €.
 - Investitore: libero 750 € → lordo 4,86%; concordato Zona 2, 92,5 mq convenzionali, classe 71–100, fascia base 366–503 € → lordo 2,37–3,26%. Netti nella scheda, come scenario.
 - Posizionamento: 1.947 €/mq; OMI sintetico 1.300–1.900 (sopra); Borsino sintetico 1.500–2.100 (dentro).
 
@@ -50,7 +50,7 @@ Canone 1.450 €, spese 90 €, deposito 1 mensilità, 120 mq.
 
 - `node tests/casi.mjs` — 46 controlli: prezzo-valore prima e seconda casa, minimo di registro, IVA, mutuo, ingresso, posizionamento, OHA-fit, rifiuto dei parametri mancanti.
 - `node tests/coerenza.mjs` — 15 confronti identici tra i file originali dei Progetti 1 e 2 e la scheda: `ownerFit` su 9 canoni (900–2.500), badge e deposito di Longare, `fascia` città e provincia (Longare), `annoAffitto` libero e concordato.
-- `node tests/controlli.mjs` — 22 controlli: nessuna «valutazione gratuita», solo Google Fonts, blocco parametri in testa, < 80 KB (schede ~62 KB, in linea con il Progetto 2), protocollo iframe, provvigione solo come formula, OMI e Borsino non mediati, notaio come fascia, nessun rendimento garantito.
+- `node tests/controlli.mjs` — 23 controlli: nessuna «valutazione gratuita», solo Google Fonts, blocco parametri in testa, < 80 KB (schede ~62 KB, in linea con il Progetto 2), protocollo iframe, provvigione solo come formula, OMI e Borsino non mediati, notaio come fascia, nessun rendimento garantito.
 
 ## Controlli post-build (27/12/2026)
 
@@ -63,7 +63,7 @@ Accessibilità secondo le Web Interface Guidelines di Vercel (snapshot 434b7f9) 
 - Stato hover per i link del pannello.
 - Animazioni: rimossa l'entrata `reveal` ereditata e mai usata; spostamento in hover limitato a `(hover:hover) and (pointer:fine)`; pressione `scale(.97)` a 160 ms; con `prefers-reduced-motion` resta solo il cambio di colore.
 
-Non applicate: Title Case, `&` e virgolette inglesi (testo italiano, CLAUDE.md); curva `--ease-out` cubic-bezier(.22,1,.36,1) mantenuta perché è il token comune delle utility pubblicate, vicinissima a quella degli standard (0.23,1,0.32,1). Esito animazioni: approvate dopo le correzioni (unico movimento: feedback del pulsante di stampa, azione rara, sotto i 300 ms, solo transform). La vista da telefono la verifica Marco.
+Non applicate: Title Case, `&` e virgolette inglesi (testo italiano, CLAUDE.md); curva `--ease-out` cubic-bezier(.22,1,.36,1) mantenuta perché è il token comune delle utility pubblicate, vicinissima a quella degli standard (0.23,1,0.32,1). Esito animazioni: approvate dopo le correzioni (unico movimento: feedback del pulsante di stampa, azione rara, sotto i 300 ms, solo transform). Resa a 390 px (emulazione iPhone in Chrome): nessun elemento fuori schermo né scorrimento laterale; la prova su iPhone reale resta a Marco. Stampa corretta: fondo bianco anche nei margini, valori OMI e Borsino dentro i riquadri.
 
 ## Limiti noti
 
