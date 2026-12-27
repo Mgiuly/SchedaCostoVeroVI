@@ -42,14 +42,28 @@ Prezzo 185.000 €, 95 mq, rendita 800 €, A/2, venditore privato, prima casa.
 
 Canone 1.450 €, spese 90 €, deposito 1 mensilità, 120 mq.
 
-- Ogni mese 1.540 €; all'ingresso 2.900 € (deposito e primo canone; provvigione esclusa, solo prassi dichiarata).
+- Ogni mese 1.540 €; all'ingresso 2.900 € (deposito e primo canone; provvigione esclusa).
+- Provvigione in due righe distinte, decisione di Marco del 27/12/2026: la prassi USAG Italy (una mensilità più IVA), con fonte accanto, come prassi di mercato per il personale USA e non come tariffa dell'agenzia; la provvigione dell'agenzia solo con la formula «condizioni definite prima, insieme e per iscritto».
 - OHA-fit sì. Con familiari: tutti i gradi (tetto minimo 1.450). Senza familiari: E-9, W-3, W-4, W-5, O-4, O-5…O-10. Al limite senza familiari (tetto 1.440, +0,7%): E-5…E-8, W-1, W-2, O-1…O-3. Identico a `OHA.ownerFit(1450)` del Progetto 1.
 
 ## Prove
 
 - `node tests/casi.mjs` — 46 controlli: prezzo-valore prima e seconda casa, minimo di registro, IVA, mutuo, ingresso, posizionamento, OHA-fit, rifiuto dei parametri mancanti.
 - `node tests/coerenza.mjs` — 15 confronti identici tra i file originali dei Progetti 1 e 2 e la scheda: `ownerFit` su 9 canoni (900–2.500), badge e deposito di Longare, `fascia` città e provincia (Longare), `annoAffitto` libero e concordato.
-- `node tests/controlli.mjs` — 16 controlli: nessuna «valutazione gratuita», solo Google Fonts, blocco parametri in testa, < 80 KB (schede ~62 KB, in linea con il Progetto 2), protocollo iframe, provvigione solo come formula, OMI e Borsino non mediati, notaio come fascia, nessun rendimento garantito.
+- `node tests/controlli.mjs` — 22 controlli: nessuna «valutazione gratuita», solo Google Fonts, blocco parametri in testa, < 80 KB (schede ~62 KB, in linea con il Progetto 2), protocollo iframe, provvigione solo come formula, OMI e Borsino non mediati, notaio come fascia, nessun rendimento garantito.
+
+## Controlli post-build (27/12/2026)
+
+Accessibilità secondo le Web Interface Guidelines di Vercel (snapshot 434b7f9) e animazioni secondo gli standard di Emil Kowalski. Correzioni applicate:
+
+- Link «Vai alla scheda» per saltare al contenuto; `<main>` focalizzabile; `<noscript>` con avviso.
+- `meta theme-color` #2C3E50; `text-wrap: balance` sui titoli di sezione; `touch-action: manipulation` sul pulsante.
+- Numeri con `Intl.NumberFormat` e `useGrouping: 'always'` (1.848 €), con ripiego solo dove il browser non lo supporta.
+- Messaggio di errore con l'indicazione di come correggere (file da compilare e comando di rigenerazione); codici con `translate="no"`.
+- Stato hover per i link del pannello.
+- Animazioni: rimossa l'entrata `reveal` ereditata e mai usata; spostamento in hover limitato a `(hover:hover) and (pointer:fine)`; pressione `scale(.97)` a 160 ms; con `prefers-reduced-motion` resta solo il cambio di colore.
+
+Non applicate: Title Case, `&` e virgolette inglesi (testo italiano, CLAUDE.md); curva `--ease-out` cubic-bezier(.22,1,.36,1) mantenuta perché è il token comune delle utility pubblicate, vicinissima a quella degli standard (0.23,1,0.32,1). Esito animazioni: approvate dopo le correzioni (unico movimento: feedback del pulsante di stampa, azione rara, sotto i 300 ms, solo transform). La vista da telefono la verifica Marco.
 
 ## Limiti noti
 

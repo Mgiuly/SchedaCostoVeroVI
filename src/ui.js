@@ -2,8 +2,12 @@
 (function () {
   var P = PARAMETRI, app = document.getElementById('app');
   var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
-  // separatore delle migliaia anche a 4 cifre (1.848), che Intl it-IT ometterebbe
-  var nf = function (d) { return { format: function (x) { var p = Number(x).toFixed(d).split('.'); return p[0].replace(/\B(?=(\d{3})+(?!\d))/g, '.') + (p[1] ? ',' + p[1] : ''); } }; };
+  // Intl con useGrouping 'always': it-IT di norma omette il punto a 4 cifre (1848). Ripiego manuale solo dove non supportato.
+  var nf = function (d) {
+    var f = new Intl.NumberFormat('it-IT', { minimumFractionDigits: d, maximumFractionDigits: d, useGrouping: 'always' });
+    if (f.format(1848).indexOf('1.848') === 0) return f;
+    return { format: function (x) { var p = Number(x).toFixed(d).split('.'); return p[0].replace(/\B(?=(\d{3})+(?!\d))/g, '.') + (p[1] ? ',' + p[1] : ''); } };
+  };
   var eur = function (x, d) { return nf(d == null ? 0 : d).format(x) + '\u00a0€'; };
   var eur2 = function (x) { return eur(x, 2); };
   var pct = function (x) { return nf(2).format(x) + '%'; };
@@ -17,8 +21,8 @@
   if (R.errori) {
     document.getElementById('h1').textContent = 'Scheda non generabile';
     app.innerHTML = '<section class="errori" role="alert"><h2>Parametri essenziali mancanti o senza fonte</h2>'
-      + '<p>La scheda non mostra numeri finché questi campi del blocco PARAMETRI non sono compilati:</p><ul class="list">'
-      + R.errori.map(function (e) { return '<li><code>' + esc(e) + '</code></li>'; }).join('') + '</ul></section>';
+      + '<p>La scheda non mostra numeri finché questi campi del blocco PARAMETRI non sono compilati. Completali in <code translate="no">annunci/' + esc(P && P.codiceGestionale || 'CODICE') + '.json</code> e rigenera con <code translate="no">node build.mjs</code>.</p><ul class="list">'
+      + R.errori.map(function (e) { return '<li><code translate="no">' + esc(e) + '</code></li>'; }).join('') + '</ul></section>';
     return altezza();
   }
 
@@ -91,7 +95,9 @@
     h.push('<h2>Costo vero dell’affitto</h2><div class="split">');
     h.push('<div><p class="kicker">Ogni mese</p><span class="big">' + eur(Af.mensile) + '</span><p class="sheet-note">Canone ' + eur(P.canoneMensile) + ' e spese condominiali ' + eur(P.speseCondominialiMensili) + '. Utenze escluse.</p></div>');
     h.push('<div><p class="kicker">All’ingresso</p><span class="big">' + eur(Af.ingresso) + '</span><p class="sheet-note">Deposito ' + eur(Af.deposito) + ' e primo canone. Provvigione esclusa.</p></div></div>');
-    h.push('<div class="tbl-wrap"><table><tbody><tr><td>Provvigione d’agenzia<small>' + esc(P.prassiProvvigione.testo) + '<br>Fonte: ' + esc(P.prassiProvvigione.fonte) + ' · ' + esc(P.prassiProvvigione.periodo) + '</small></td><td>Condizioni definite prima, insieme e per iscritto</td></tr></tbody></table></div>');
+    h.push('<div class="tbl-wrap"><table><tbody>'
+      + '<tr><td>Prassi di mercato per il personale USA<small>Prassi di mercato, non tariffa dell’agenzia. Fonte: ' + esc(P.prassiProvvigione.fonte) + ' · ' + esc(P.prassiProvvigione.periodo) + '</small></td><td>' + esc(P.prassiProvvigione.testo) + '</td></tr>'
+      + '<tr><td>Provvigione d’agenzia</td><td>Condizioni definite prima, insieme e per iscritto</td></tr></tbody></table></div>');
 
     h.push('<h2>OHA-fit</h2>');
     var gr = function (list, dep) {

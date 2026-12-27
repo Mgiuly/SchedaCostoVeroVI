@@ -27,14 +27,13 @@ html.embedded .page-head{margin-bottom:var(--space-3)}
 .note strong{color:var(--white)}
 @media (max-width:640px){form{padding:var(--space-3)}}
 .btn{font-family:var(--font-display);color:#fff;display:inline-flex;justify-content:center;align-items:center;padding:16px 32px;min-height:48px;border:1px solid transparent;border-radius:var(--radius-pill);font-size:15px;font-weight:600;letter-spacing:.04em;cursor:pointer;transition:background-color .2s var(--ease-out),transform .2s var(--ease-out)}
-.btn:hover{transform:translateY(-1px)}.btn:active{transform:none}
+@media (hover:hover) and (pointer:fine){.btn:hover{transform:translateY(-1px)}}
+.btn:active{transform:scale(.97);transition-duration:.16s}
 .btn-primary{background:var(--teal)}.btn-primary:hover{background:var(--teal-hover)}
 .results{margin-top:var(--space-5);background:var(--sheet);color:var(--sheet-muted);padding:var(--space-5);border-radius:var(--radius-panel);box-shadow:var(--shadow-panel);scroll-margin-top:var(--space-3)}
 @media (max-width:640px){.results{padding:var(--space-3)}}
 .results:focus{outline:none}
-.results.reveal{animation:reveal .5s var(--ease-out)}
-@keyframes reveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){.results.reveal{animation:none}.btn{transition:none}.btn:hover{transform:none}}
+@media (prefers-reduced-motion:reduce){.btn{transition:background-color .2s var(--ease-out)}.btn:hover,.btn:active{transform:none}}
 .results h2{font-family:var(--font-display);font-size:20px;font-weight:700;color:var(--sheet-text);margin:0 0 var(--space-2);padding-top:var(--space-4);border-top:1px solid var(--sheet-line)}
 .results h2:first-child{padding-top:0;border-top:0}
 .kicker{margin:0;font-family:var(--font-display);font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--teal)}
@@ -92,3 +91,10 @@ td small{display:block;color:var(--sheet-muted);font-weight:400}
 .results>h2:first-of-type{padding-top:0;border-top:0}
 .pos3 .v{white-space:nowrap;font-size:18px}
 @media print{.results h2{break-after:avoid}.results>h2:first-of-type{break-before:page}}
+.btn{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.panel h2,.results h2{text-wrap:balance}
+.panel a{text-underline-offset:3px;transition:color .2s ease}@media (hover:hover) and (pointer:fine){.panel a:hover{color:#fff}}
+.skip{position:absolute;left:var(--space-2);top:-60px;padding:var(--space-1) var(--space-2);background:var(--mint);color:var(--deep);font-weight:700;border-radius:var(--radius-field);z-index:10}
+.skip:focus{top:var(--space-2)}
+#app:focus{outline:none}
+@media print{.skip{display:none}}
