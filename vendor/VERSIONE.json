@@ -1,0 +1,25 @@
+{
+  "importatoIl": "2026-12-27",
+  "progetto1": {
+    "repo": "01-oha-fit-checker",
+    "commit": "f17d2f1",
+    "modificheNonCommesse": false,
+    "sha256": "a53e17975546a192",
+    "oha": {
+      "locality": "IT073",
+      "effectiveDate": "2026-12-16",
+      "verifiedDate": "2026-12-27",
+      "roe": 0.9079,
+      "fonte": "DTMO OHA Rate Lookup, travel.dod.mil (dati-oha-verificati.md)"
+    }
+  },
+  "progetto2": {
+    "repo": "02-vendere-o-affittare",
+    "commit": "647d931",
+    "modificheNonCommesse": false,
+    "sha256": "abd85964b185967c",
+    "verificatoIl": "27/12/2026",
+    "fonteCitta": "Accordo territoriale Comune di Vicenza 08/01/2019 (dep. 28/01/2019), All. 2 «Fasce di oscillazione», p. 54 di fonti/Accordo_Territoriale_Vicenza_completo_allegati_2019.pdf; trascrizione dati-fasce-citta-da-allegati.md, riscontrata 90/90 con la tabella del sito del Comune.",
+    "fonteProvincia": "Accordo territoriale Comuni della provincia di Vicenza 03/04/2019 (dep. 23/04/2019), All. 1, p. 13 di fonti/Accordo_territoriale_Comuni_Provincia_Vicenza.pdf; trascrizione dati-fasce-e-verifica-fonti.md §2, riscontrata 21/21 con CanoneConcordatoVI."
+  }
+}
